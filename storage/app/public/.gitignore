@@ -1,0 +1,27 @@
+# Website assets served through the public/storage symlink.
+#
+# The site's own images, PDFs and videos live here and are tracked, so a fresh
+# clone renders every page. Only junk is ignored. Stylesheets and scripts are
+# in public/css and public/js.
+#
+# To keep binaries out of git instead (as the old core-PHP repo did with
+# assets/), replace this file's rules with:
+#   *
+#   !.gitignore
+
+!*
+!*/
+
+*.zip
+*.rar
+*.7z
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# The homepage background video is ~450 MB, over GitHub's 100 MB file limit.
+# Copy assets/videos/Rsmart-vd-.mp4 to each server by hand (or compress it below 100 MB and remove this rule).
+assets/videos/*.mp4

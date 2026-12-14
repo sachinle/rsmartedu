@@ -1,0 +1,162 @@
+/* "Enquire Now!" side button: same look and position as the original site's widget button. */
+.rs-enquiry-button {
+    background-color: #4c79dc;
+    border: none;
+    padding: 6px 15px;
+    color: #fff;
+    border-radius: 4px;
+    z-index: 9990;
+    cursor: pointer;
+    position: fixed;
+    right: -50px;
+    top: 50%;
+    transform: rotateZ(270deg);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.rs-enquiry-button:hover,
+.rs-enquiry-button:focus {
+    background-color: #3a64c0;
+    color: #fff;
+}
+
+.rs-enquiry[hidden] {
+    display: none;
+}
+
+.rs-enquiry {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.rs-enquiry__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.rs-enquiry__panel {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    max-height: calc(100vh - 32px);
+    overflow-y: auto;
+    background: #ddd;
+    border-radius: 6px;
+    padding: 28px 24px 24px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+    font-family: "Nunito Sans", sans-serif;
+}
+
+.rs-enquiry__close {
+    position: absolute;
+    top: 6px;
+    right: 10px;
+    background: none;
+    border: 0;
+    padding: 0 6px;
+    font-size: 28px;
+    line-height: 1;
+    color: #333;
+    cursor: pointer;
+}
+
+.rs-enquiry__close:hover,
+.rs-enquiry__close:focus {
+    background: none;
+    color: #000;
+}
+
+.rs-enquiry__title {
+    margin: 0 0 16px;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.rs-enquiry__form {
+    display: flex;
+    flex-direction: column;
+}
+
+.rs-enquiry__form label {
+    margin: 10px 0 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+}
+
+.rs-enquiry__form input,
+.rs-enquiry__form select {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    background: #fff;
+    font-size: 15px;
+    color: #222;
+}
+
+.rs-enquiry__error {
+    margin-top: 4px;
+    font-size: 13px;
+    color: #c00;
+}
+
+.rs-enquiry__submit {
+    margin-top: 18px;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 4px;
+    background: #4c79dc;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.rs-enquiry__submit:hover,
+.rs-enquiry__submit:focus {
+    background: #3a64c0;
+    color: #fff;
+}
+
+.rs-enquiry__success {
+    margin: 0;
+    text-align: center;
+    font-size: 16px;
+    color: #1d6b2f;
+}
+
+.rs-form-status {
+    margin: 0 0 16px;
+    padding: 12px 16px;
+    border-radius: 4px;
+    background: #e3f4e6;
+    color: #1d6b2f;
+}
+
+.rs-form-status--error {
+    background: #fbe4e4;
+    color: #a40000;
+}
+
+/* Enquiry form on a dark panel (Admission 2026-27 page). */
+.rs-enquiry__form--dark label {
+    color: #fff;
+}
+
+.rs-enquiry__form--dark .rs-enquiry__error {
+    color: #ffb3b3;
+}
+
+.rs-enquiry__success--dark {
+    padding: 24px 0;
+    color: #fff;
+}
