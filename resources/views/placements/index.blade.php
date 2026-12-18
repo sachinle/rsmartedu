@@ -113,14 +113,6 @@
                 <div class="rgu-logo-pill"><img src="{{ storage_asset('assets/images/2025/02/' . $logo) }}" alt="Recruiter" loading="lazy"></div>
             @endforeach
         </div></div>
-
-        <div class="rgu-container" style="margin-top: 26px;">
-            <div class="rgu-pill-cloud rgu-reveal">
-                @foreach (['ServiceNow','TCS','Infosys','Autodesk','TAFE','abluvo','Trustt','Neotech','IntelliPaat','UST','ValueMomentum','TechGenzi','Vivnovation','Turing','Qualitest','Palo Alto Networks','Datapage','TVS','Rently','Zappyworks','IBM','Zoho','Crayonte','SigniGroup','Wipro','Tartlabs','Unschool.in','Seyon','Technosoft','State Street HCL Services','Dhyan Infotech','JMAN Group','Softcrylic','Cognizant','ChainSys','SISA','Robosoft','Expleo','Deloitte','Accenture','Axis Bank','Capgemini','CorroHealth','Avantor','Omega Healthcare','NicheHands','Cotiviti','Cloud Destinations','HDFC Life','Mitsogo','Sutherland','Heritage Insurance Broking','Hexaware','Allsec Technologies','Tata Elxsi','CSS Corp','Avasoft','Radware','Titan Company','HCL','Nimble Wireless','Focus Edumatics','Vee Technologies','Winways','Claysys'] as $rec)
-                    <span class="rgu-pill-chip">{{ $rec }}</span>
-                @endforeach
-            </div>
-        </div>
     </section>
 </div>
 @endsection

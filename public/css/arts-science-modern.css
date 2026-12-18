@@ -469,6 +469,10 @@
 @media (max-width: 680px) {
   .rgu-overview-ribbon { grid-template-columns: 1fr; }
   .rgu-s2p-photos { grid-template-columns: 1fr; }
+  .rgu-hover-carousel { padding: 20px 16px; padding-top: 64px; }
+  .rgu-hover-title { font-size: 22px; left: 16px; top: 20px; }
+  .rgu-hover-card, .rgu-hover-card__img { width: 165px; height: 215px; }
+  .rgu-hover-track:hover .rgu-hover-card:hover { transform: scale(1.25); }
 }
 
 /* ---------- Hover-Expand Carousel (Arts & Science Gallery) ---------- */

@@ -39,7 +39,7 @@
     <section class="rgu-panel rgu-panel--plum rgu-spotlight rgu-section" style="padding: 58px 0;">
         <div class="rgu-container" style="text-align: center;">
             <span class="rgu-eyebrow rgu-eyebrow--dark"><span class="rgu-eyebrow-dot"></span> Our Academic Coaches</span>
-            <h1 class="rgu-hero__heading" style="margin: 0 auto 12px; max-width: 720px;">
+            <h1 class="rgu-hero__heading rgu-team-hero__heading">
                 The People Who <span class="rgu-title-gradient">Train You</span>
             </h1>
             <p class="rgu-subtitle" style="margin: 0 auto 24px;">

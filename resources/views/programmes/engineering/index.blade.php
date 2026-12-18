@@ -14,22 +14,46 @@
 @php
     $engSems = [
         'sem1' => [
-            ['title' => 'Semester I · Foundation & Cloud Coding', 'cls' => '', 'items' => ['Google Colab for cloud coding', 'Pointers and memory management', 'Professional networking on LinkedIn', 'HackerRank: C intermediate']],
+            'num' => '01',
+            'label' => 'Semester I',
+            'year' => 'Year 1',
+            'theme' => 'Foundation & Cloud Coding',
+            'items' => ['Google Colab for cloud coding', 'Pointers and memory management', 'Professional networking on LinkedIn', 'HackerRank: C intermediate'],
         ],
         'sem2' => [
-            ['title' => 'Semester II · Core Engineering Stack', 'cls' => 'rgu-dash-card--sky', 'items' => ['Excel and analytics', 'Mastering Java fundamentals', 'Git and version control', 'Soft skills I']],
+            'num' => '02',
+            'label' => 'Semester II',
+            'year' => 'Year 1',
+            'theme' => 'Core Engineering Stack',
+            'items' => ['Excel and analytics', 'Mastering Java fundamentals', 'Git and version control', 'Soft skills I'],
         ],
         'sem3' => [
-            ['title' => 'Semester III · Full-Stack & Data Structures', 'cls' => 'rgu-dash-card--lime', 'items' => ['HackerRank: SQL certification', 'HackerEarth: data structures', 'HTML, CSS and Bootstrap', 'Soft skills II', 'Java full stack']],
+            'num' => '03',
+            'label' => 'Semester III',
+            'year' => 'Year 2',
+            'theme' => 'Full-Stack & Data Structures',
+            'items' => ['HackerRank: SQL certification', 'HackerEarth: data structures', 'HTML, CSS and Bootstrap', 'Soft skills II', 'Java full stack'],
         ],
         'sem4' => [
-            ['title' => 'Semester IV · AI & Algorithms', 'cls' => '', 'items' => ['Prompt engineering', 'Algorithms specialisation', 'HackerEarth: algorithms', 'Soft skills III']],
+            'num' => '04',
+            'label' => 'Semester IV',
+            'year' => 'Year 2',
+            'theme' => 'AI & Algorithms',
+            'items' => ['Prompt engineering', 'Algorithms specialisation', 'HackerEarth: algorithms', 'Soft skills III'],
         ],
         'sem5' => [
-            ['title' => 'Semester V · Enterprise Back-End', 'cls' => 'rgu-dash-card--sky', 'items' => ['Meta Back-End Developer Professional', 'Soft skills IV']],
+            'num' => '05',
+            'label' => 'Semester V',
+            'year' => 'Year 3',
+            'theme' => 'Enterprise Back-End',
+            'items' => ['Meta Back-End Developer Professional', 'Soft skills IV'],
         ],
         'sem68' => [
-            ['title' => 'Semesters VI to VIII · Career Training & Global Immersion', 'cls' => 'rgu-dash-card--lime', 'items' => ['CCNA module 3', 'Google Cybersecurity Professional', 'Reinforcement Learning', 'DevOps & Spring Boot course', 'Agile methodology & AWS cloud essentials', 'YES programme: entrepreneurship skill development', 'HackerEarth hackathons, coding competitions & open-source contributions']],
+            'num' => '06',
+            'label' => 'Semesters VI–VIII',
+            'year' => 'Years 3–4',
+            'theme' => 'Career Training & Global Immersion',
+            'items' => ['CCNA module 3', 'Google Cybersecurity Professional', 'Reinforcement Learning', 'DevOps & Spring Boot course', 'Agile methodology & AWS cloud essentials', 'YES programme: entrepreneurship skill development', 'HackerEarth hackathons, coding competitions & open-source contributions'],
         ],
     ];
 @endphp
@@ -157,40 +181,58 @@
         </div>
     </section>
 
-    {{-- 4. SEMESTER PLAN (I TO VIII): INTERACTIVE DASHBOARD TABS --}}
+    {{-- 4. SEMESTER PLAN (I TO VIII): SPLIT TIMELINE + CURRICULUM STAGE --}}
     <section class="rgu-panel rgu-panel--plum rgu-spotlight rgu-section">
         <div class="rgu-container">
             <div class="rgu-head-center rgu-reveal">
                 <span class="rgu-eyebrow rgu-eyebrow--dark"><span class="rgu-eyebrow-dot"></span> Semester Plan · 4 Years</span>
                 <h2 class="rgu-title">Academic Mandates, <span class="rgu-title-gradient">Semesters I to VIII</span></h2>
-                <p class="rgu-subtitle" style="margin-bottom: 24px;">
+                <p class="rgu-subtitle" style="margin-bottom: 32px;">
                     Shared across the Computer Science, Cybersecurity and Data &amp; AI tracks. Each track then adds its own domain excellence.
                 </p>
-
-                <div class="rgu-tabs" role="tablist" aria-label="Engineering Semesters" style="flex-wrap: wrap; justify-content: center;">
-                    <button type="button" class="rgu-tab-btn is-active" data-dash-tab="sem1">Semester I</button>
-                    <button type="button" class="rgu-tab-btn" data-dash-tab="sem2">Semester II</button>
-                    <button type="button" class="rgu-tab-btn" data-dash-tab="sem3">Semester III</button>
-                    <button type="button" class="rgu-tab-btn" data-dash-tab="sem4">Semester IV</button>
-                    <button type="button" class="rgu-tab-btn" data-dash-tab="sem5">Semester V</button>
-                    <button type="button" class="rgu-tab-btn" data-dash-tab="sem68">Semesters VI–VIII</button>
-                </div>
             </div>
 
-            @foreach ($engSems as $key => $cards)
-                <div class="rgu-dash-panel {{ $key === 'sem1' ? 'is-active' : '' }}" data-dash-panel="{{ $key }}" style="grid-template-columns: 1fr; max-width: 820px; margin: 0 auto;">
-                    @foreach ($cards as $card)
-                        <div class="rgu-dash-card {{ $card['cls'] }}">
-                            <h4>{{ $card['title'] }}</h4>
-                            <div class="rgu-sem-tags">
-                                @foreach ($card['items'] as $item)
-                                    <span class="rgu-sem-tag">{{ $item }}</span>
+            <div class="rgu-sem-explorer rgu-reveal">
+                <div class="rgu-sem-rail" role="tablist" aria-label="Engineering Semesters">
+                    @foreach ($engSems as $key => $sem)
+                        <button type="button" class="rgu-sem-nav {{ $key === 'sem1' ? 'is-active' : '' }}" data-dash-tab="{{ $key }}">
+                            <span class="rgu-sem-nav__num">{{ $sem['num'] }}</span>
+                            <span class="rgu-sem-nav__text">
+                                <strong>{{ $sem['label'] }}</strong>
+                                <small>{{ $sem['theme'] }}</small>
+                            </span>
+                            <span class="rgu-sem-nav__count">{{ count($sem['items']) }}</span>
+                        </button>
+                    @endforeach
+                </div>
+
+                <div class="rgu-sem-stage">
+                    @foreach ($engSems as $key => $sem)
+                        <div class="rgu-sem-panel-view {{ $key === 'sem1' ? 'is-active' : '' }}" data-dash-panel="{{ $key }}">
+                            <div class="rgu-sem-stage__head">
+                                <div>
+                                    <span class="rgu-sem-stage__badge">{{ $sem['year'] }} · {{ $sem['label'] }}</span>
+                                    <h3>{{ $sem['theme'] }}</h3>
+                                </div>
+                                <span class="rgu-sem-stage__pill"><i class="fas fa-layer-group"></i> {{ count($sem['items']) }} Core Mandates</span>
+                            </div>
+
+                            <div class="rgu-sem-modules">
+                                @foreach ($sem['items'] as $idx => $item)
+                                    <div class="rgu-sem-mod">
+                                        <span class="rgu-sem-mod__idx">{{ str_pad((string) ($idx + 1), 2, '0', STR_PAD_LEFT) }}</span>
+                                        <span class="rgu-sem-mod__name">{{ $item }}</span>
+                                    </div>
                                 @endforeach
+                            </div>
+
+                            <div class="rgu-sem-stage__foot">
+                                <span><i class="fas fa-check-circle"></i> Shared across Computer Science, Cybersecurity &amp; Data &amp; AI</span>
                             </div>
                         </div>
                     @endforeach
                 </div>
-            @endforeach
+            </div>
         </div>
     </section>
 

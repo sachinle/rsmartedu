@@ -138,25 +138,80 @@
                 </div>
             </div>
 
-            <h3 style="margin-bottom: 10px;">Unicorns (Current Value)</h3>
-            <div class="rgu-pill-cloud rgu-reveal" style="margin-bottom: 22px;">
-                @foreach (['Golden Feathers · ₹15 Cr','Buyofuel · ₹250 Cr','CercleX · ₹60 Cr','Beyond Sustainability · ₹9 Cr','KovaiBSF · ₹6 Cr','Raheja Solar · ₹26 Cr','E-Sandhai · ₹21 Cr','Newboo · ₹12 Cr','InSense · ₹60 Cr','Yali Mobility · ₹13 Cr','Chrissron · ₹8 Cr','Solavio · ₹8 Cr','Hiverick · ₹12 Cr','HarioT · ₹15 Cr','Grow Your Farms · ₹5 Cr','Hyperstack · ₹5 Cr','Ippo Pay · ₹5 Cr','Invypro · ₹5 Cr','Hulikkal · ₹5 Cr','PattuThadam · ₹5 Cr'] as $u)
-                    <span class="rgu-pill-chip">{{ $u }}</span>
-                @endforeach
+            @php
+                $unicorns = [
+                    ['Golden Feathers','₹15 Cr'],['Buyofuel','₹250 Cr'],['CercleX','₹60 Cr'],['Beyond Sustainability','₹9 Cr'],
+                    ['KovaiBSF','₹6 Cr'],['Raheja Solar','₹26 Cr'],['E-Sandhai','₹21 Cr'],['Newboo','₹12 Cr'],
+                    ['InSense','₹60 Cr'],['Yali Mobility','₹13 Cr'],['Chrissron','₹8 Cr'],['Solavio','₹8 Cr'],
+                    ['Hiverick','₹12 Cr'],['HarioT','₹15 Cr'],['Grow Your Farms','₹5 Cr'],['Hyperstack','₹5 Cr'],
+                    ['Ippo Pay','₹5 Cr'],['Invypro','₹5 Cr'],['Hulikkal','₹5 Cr'],['PattuThadam','₹5 Cr'],
+                ];
+                $startups = ['IppoPay','GradRaise','Pepaa','Solavio','RSR','Eyan','Good for All','Drona','99','Elders A2Z','Spotknack','arcRobotics','Rydo','Grow Your Farms','Climec Labs','Mahinsure','TGS The Green Store','WATTello','Terra','Envinova','Meal Zy','Copyva','The Moneybin','Unitrix','Papercraft','RankYouHigher'];
+                $clubs = [
+                    ['SDG Club', 'fa-globe-asia'],
+                    ['NCC', 'fa-shield-alt'],
+                    ['Youth Red Cross', 'fa-heartbeat'],
+                    ['Femme', 'fa-venus'],
+                    ['Sky Watching Club', 'fa-moon'],
+                    ['RISE English Club', 'fa-book-open'],
+                    ['Cultural Club', 'fa-theater-masks'],
+                    ['Tamil Club', 'fa-feather-alt'],
+                    ['Music Band', 'fa-music'],
+                    ['Nature Club', 'fa-leaf'],
+                ];
+            @endphp
+
+            <div class="rgu-eco-block rgu-reveal">
+                <div class="rgu-eco-block__head">
+                    <h3><i class="fas fa-crown"></i> Unicorns (Current Value)</h3>
+                    <span class="rgu-eco-block__tag">20 Ventures</span>
+                </div>
+                <div class="rgu-unicorn-grid">
+                    @foreach ($unicorns as $u)
+                        @php $init = strtoupper(substr(preg_replace('/[^A-Za-z0-9]/', '', $u[0]), 0, 2)); @endphp
+                        <div class="rgu-unicorn-card">
+                            <div class="rgu-unicorn-card__top">
+                                <span class="rgu-eco-badge">{{ $init }}</span>
+                                <span class="rgu-val-pill">{{ $u[1] }}</span>
+                            </div>
+                            <strong class="rgu-unicorn-card__name">{{ $u[0] }}</strong>
+                        </div>
+                    @endforeach
+                </div>
             </div>
 
-            <h3 style="margin-bottom: 10px;">Successful Startups</h3>
-            <div class="rgu-pill-cloud rgu-reveal" style="margin-bottom: 22px;">
-                @foreach (['IppoPay','GradRaise','Pepaa','Solavio','RSR','Eyan','Good for All','Drona','99','Elders A2Z','Spotknack','arcRobotics','Rydo','Grow Your Farms','Climec Labs','Mahinsure','TGS The Green Store','WATTello','Terra','Envinova','Meal Zy','Copyva','The Moneybin','Unitrix','Papercraft','RankYouHigher'] as $s)
-                    <span class="rgu-pill-chip">{{ $s }}</span>
-                @endforeach
+            <div class="rgu-eco-block rgu-reveal">
+                <div class="rgu-eco-block__head">
+                    <h3><i class="fas fa-rocket"></i> Successful Startups</h3>
+                    <span class="rgu-eco-block__tag">26 Startups</span>
+                </div>
+                <div class="rgu-startup-grid">
+                    @foreach ($startups as $s)
+                        @php $init = strtoupper(substr(preg_replace('/[^A-Za-z0-9]/', '', $s), 0, 2)); @endphp
+                        <div class="rgu-startup-card">
+                            <span class="rgu-eco-badge rgu-eco-badge--sky">{{ $init }}</span>
+                            <span class="rgu-startup-card__name">{{ $s }}</span>
+                        </div>
+                    @endforeach
+                </div>
             </div>
 
-            <h3 style="margin-bottom: 10px;">NASA Clubs (1 Credit / Semester)</h3>
-            <div class="rgu-pill-cloud rgu-reveal">
-                @foreach (['SDG Club','NCC','Youth Red Cross','Femme','Sky Watching Club','RISE English Club','Cultural Club','Tamil Club','Music Band','Nature Club'] as $c)
-                    <span class="rgu-pill-chip">{{ $c }}</span>
-                @endforeach
+            <div class="rgu-eco-block rgu-reveal" style="margin-bottom: 0;">
+                <div class="rgu-eco-block__head">
+                    <h3><i class="fas fa-users"></i> NASA Clubs (1 Credit / Semester)</h3>
+                    <span class="rgu-eco-block__tag">10 Student Clubs</span>
+                </div>
+                <div class="rgu-club-grid">
+                    @foreach ($clubs as $c)
+                        <div class="rgu-club-card">
+                            <span class="rgu-club-card__icon"><i class="fas {{ $c[1] }}"></i></span>
+                            <div>
+                                <strong>{{ $c[0] }}</strong>
+                                <small>1 Credit / Semester</small>
+                            </div>
+                        </div>
+                    @endforeach
+                </div>
             </div>
         </div>
     </section>

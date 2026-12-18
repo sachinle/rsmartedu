@@ -102,8 +102,8 @@
 
     <section class="rgu-section" style="padding-top: 0;">
         <div class="rgu-container">
-            <div class="rgu-map-frame rgu-reveal">
-                <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            <div class="rgu-map-frame">
+                <iframe referrerpolicy="no-referrer-when-downgrade"
                         src="https://maps.google.com/maps?q=Rathinam+IT+%26+Technology+Park+Eachanari+Coimbatore&output=embed"
                         title="Map of Rathinam IT and Technology Park, Coimbatore"></iframe>
             </div>

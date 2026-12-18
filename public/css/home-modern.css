@@ -239,10 +239,10 @@
 .rgu-hero {
   position: relative;
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  align-items: stretch;
-  gap: 36px;
-  padding: 28px 32px;
+  grid-template-columns: 1fr;
+  align-items: center;
+  min-height: clamp(480px, 48vw, 660px);
+  padding: 52px 44px;
   margin: 10px 16px 0;
   border-radius: 28px;
   background: radial-gradient(circle at 12% 20%, rgba(145, 42, 143, 0.45), transparent 45%),
@@ -266,6 +266,7 @@
 .rgu-hero__content {
   position: relative;
   z-index: 2;
+  max-width: 720px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -310,30 +311,40 @@
   width: 100%;
 }
 
-/* Full-area Right-Side Video Card */
+/* Full-area Background Video */
 .rgu-hero-showcase {
-  position: relative;
-  z-index: 2;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
   width: 100%;
-  min-height: 440px;
+  height: 100%;
   display: flex;
   align-items: stretch;
+  pointer-events: none;
 }
 
 .rgu-hero-video-card {
+  position: relative;
   width: 100%;
   height: 100%;
-  min-height: 440px;
-  border-radius: 22px;
+  border-radius: 0;
   overflow: hidden;
-  border: 2px solid rgba(232, 180, 230, 0.28);
-  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.42);
+  border: none;
+  box-shadow: none;
   background: #0f1222;
+}
+.rgu-hero-video-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(95deg, rgba(26, 7, 32, 0.88) 0%, rgba(26, 7, 32, 0.68) 55%, rgba(42, 11, 48, 0.45) 100%);
+  pointer-events: none;
 }
 .rgu-hero-video-card__player {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   display: block;
 }
 
@@ -870,20 +881,52 @@
   .rgu-hero { grid-template-columns: 1fr; padding: 32px 24px; gap: 24px; }
   .rgu-hero-showcase { min-height: auto; }
   .rgu-highlights-layout, .rgu-why-grid, .rgu-faq-grid { grid-template-columns: 1fr; }
-  .rgu-prog-grid, .rgu-kpi-strip, .rgu-timeline, .rgu-testi-grid { grid-template-columns: 1fr 1fr; }
+  .rgu-prog-grid, .rgu-kpi-strip, .rgu-testi-grid { grid-template-columns: repeat(3, 1fr); }
+  .rgu-timeline { grid-template-columns: repeat(2, 1fr) !important; }
   .rgu-timeline::before { display: none; }
-  .rgu-cohort-row-card { grid-template-columns: 1fr 1fr; }
+  .rgu-cohort-row-card { grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 16px 18px; }
+  .rgu-cohort-row-card .rgu-cohort-name,
+  .rgu-cohort-row-card .rgu-bar-track { grid-column: 1 / -1; }
   .rgu-posters-mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
   .rgu-poster-card--tall, .rgu-poster-card--wide { grid-row: auto; grid-column: auto; }
 }
-@media (max-width: 680px) {
+@media (max-width: 767px) {
   .rgu-panel, .rgu-hero, .rgu-ticker { margin-left: 8px; margin-right: 8px; border-radius: 20px; }
   .rgu-section { padding: 36px 0; }
-  .rgu-hero { padding: 24px 18px; }
-  .rgu-hero-chips, .rgu-prog-grid, .rgu-kpi-strip, .rgu-cohort-row-card, .rgu-timeline, .rgu-testi-grid, .rgu-posters-mosaic { grid-template-columns: 1fr; }
+  .rgu-hero { padding: 28px 18px; min-height: auto; }
+  .rgu-hero-chips, .rgu-kpi-strip { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .rgu-prog-grid, .rgu-testi-grid, .rgu-posters-mosaic { grid-template-columns: 1fr; }
+  .rgu-cohort-row-card { grid-template-columns: repeat(2, 1fr); }
+  .rgu-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+  }
+  .rgu-tab-btn {
+    width: 100%;
+    padding: 10px 10px !important;
+    border-radius: 12px !important;
+    background: #ffffff !important;
+    border: 1px solid var(--rgu-line) !important;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+    font-size: 12.5px !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .rgu-timeline { grid-template-columns: repeat(2, 1fr) !important; gap: 14px; }
   .rgu-kpi-box { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.12); }
   .rgu-kpi-box:last-child { border-bottom: none; }
   .rgu-testi-card--featured { transform: none; }
+}
+@media (max-width: 480px) {
+  .rgu-timeline { grid-template-columns: 1fr !important; }
 }
 
 /* ---------- 3-Step Curved Arc Process ("How it Works?" Exact SVG Arc) ---------- */
