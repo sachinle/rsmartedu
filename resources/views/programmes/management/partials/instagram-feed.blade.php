@@ -1,75 +1,23 @@
-<section class="elementor-section elementor-top-section elementor-element elementor-element-c274bc1 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="c274bc1" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-46ed408" data-id="46ed408" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-81edbe0 elementor-widget elementor-widget-spacer" data-id="81edbe0" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-8ec896b elementor-widget elementor-widget-ucaddon_gradient_text_effect" data-id="8ec896b" data-element_type="widget" data-widget_type="ucaddon_gradient_text_effect.default">
-				<div class="elementor-widget-container">
-					
-<!-- start Gradient Text Effect -->
-<style>/* widget: Gradient Text Effect */
+<section class="rgu-panel rgu-panel--night rgu-spotlight rgu-section">
+    <div class="rgu-container">
+        <div class="rgu-s2p-grid">
+            <div class="rgu-reveal">
+                <span class="rgu-eyebrow rgu-eyebrow--dark"><span class="rgu-eyebrow-dot"></span> S2P — School to Placement</span>
+                <h2 class="rgu-title">Lead Global <span class="rgu-title-gradient">Enterprises</span></h2>
+                <p class="rgu-subtitle" style="margin-bottom: 24px;">
+                    Step into R-Smart Intellect Management inside Rathinam IT &amp; Technology Park and graduate with real executive experience.
+                </p>
+                <div style="display:flex; flex-wrap:wrap; gap:12px;">
+                    <a href="{{ route('admission') }}" class="rgu-btn rgu-btn--accent">Apply for 2026–27 <i class="fas fa-arrow-right"></i></a>
+                    <a href="{{ route('contact') }}" class="rgu-btn rgu-btn--glass">Talk to Admissions</a>
+                </div>
+            </div>
 
-#uc_gradient_text_effect_elementor_8ec896b .ue_gradient_text{
-  color: #F76E1B;
-}
-
-@supports ((background-clip: text) or (-webkit-background-clip: text)) and ((text-fill-color: transparent) or (-webkit-text-fill-color: transparent)) {
-  #uc_gradient_text_effect_elementor_8ec896b .ue_gradient_text{
-    background-image: linear-gradient(
-      90deg,
-      #F76E1B 0%,
-      #AE00FF 100%
-    );
-    background-size: cover;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-fill-color: transparent;
-    display:inline-block;
-    
-  }
-  #uc_gradient_text_effect_elementor_8ec896b .ue_gradient_text::selection {
-    -webkit-text-fill-color: #474747;
-  }
-}
-
-</style>
-
-<div id="uc_gradient_text_effect_elementor_8ec896b" class="ue-text">
-  <span class="ue_beginning_text"> </span> 
-  <span class="ue_gradient_text"> S2P </span>
-  <span class="ue_ending_text">  </span>
-</div>
-<!-- end Gradient Text Effect -->				</div>
-				</div>
-				<section class="elementor-section elementor-inner-section elementor-element elementor-element-117df74 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="117df74" data-element_type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-889afb8" data-id="889afb8" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-c0a4ada elementor-widget elementor-widget-shortcode" data-id="c0a4ada" data-element_type="widget" data-widget_type="shortcode.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-shortcode">[instagram-feed feed=1]</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<div class="elementor-element elementor-element-1071cb6 elementor-widget elementor-widget-spacer" data-id="1071cb6" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
+            <div class="rgu-s2p-photos rgu-reveal">
+                <img src="{{ storage_asset('assets/images/admission/about-img.jpg') }}" alt="Management Leadership">
+                <img src="{{ storage_asset('assets/images/2025/02/hub.jpg') }}" alt="RSmart Intellect Hub">
+                <img src="{{ storage_asset('assets/images/2024/01/IMG_3963-scaled.jpg') }}" alt="Executive Discussion">
+            </div>
+        </div>
+    </div>
+</section>

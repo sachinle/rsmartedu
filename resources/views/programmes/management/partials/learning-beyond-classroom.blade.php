@@ -1,154 +1,58 @@
-<section class="elementor-section elementor-top-section elementor-element elementor-element-74afb8b elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="74afb8b" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-622793e" data-id="622793e" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-5394728 elementor-widget elementor-widget-spacer" data-id="5394728" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<section class="elementor-section elementor-inner-section elementor-element elementor-element-d0ac4fc elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="d0ac4fc" data-element_type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-796d29f" data-id="796d29f" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-ee80f4e elementor-widget elementor-widget-ucaddon_gradient_text_effect" data-id="ee80f4e" data-element_type="widget" data-widget_type="ucaddon_gradient_text_effect.default">
-				<div class="elementor-widget-container">
-					
-<!-- start Gradient Text Effect -->
-<style>/* widget: Gradient Text Effect */
-
-#uc_gradient_text_effect_elementor_ee80f4e .ue_gradient_text{
-  color: #F76E1B;
-}
-
-@supports ((background-clip: text) or (-webkit-background-clip: text)) and ((text-fill-color: transparent) or (-webkit-text-fill-color: transparent)) {
-  #uc_gradient_text_effect_elementor_ee80f4e .ue_gradient_text{
-    background-image: linear-gradient(
-      90deg,
-      #F76E1B 0%,
-      #AE00FF 100%
-    );
-    background-size: cover;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-fill-color: transparent;
-    display:inline-block;
-    
-  }
-  #uc_gradient_text_effect_elementor_ee80f4e .ue_gradient_text::selection {
-    -webkit-text-fill-color: #474747;
-  }
-}
-
-</style>
-
-<div id="uc_gradient_text_effect_elementor_ee80f4e" class="ue-text">
-  <span class="ue_beginning_text"> </span> 
-  <span class="ue_gradient_text"> Learning Beyond Classroom </span>
-  <span class="ue_ending_text">  </span>
-</div>
-<!-- end Gradient Text Effect -->				</div>
-				</div>
-				<div class="elementor-element elementor-element-6fad5de elementor-widget elementor-widget-eael-adv-tabs" data-id="6fad5de" data-element_type="widget" data-widget_type="eael-adv-tabs.default">
-				<div class="elementor-widget-container">
-					        <div data-scroll-on-click="" data-scroll-speed="300" id="eael-advance-tabs-6fad5de" class="eael-advance-tabs eael-tabs-horizontal eael-tab-auto-active " data-tabid="6fad5de">
-            <div class="eael-tabs-nav">
-                <ul class="eael-tab-inline-icon" role="tablist">
-                                            <li id="semester-1" class="inactive eael-tab-item-trigger eael-tab-nav-item" aria-selected="true" data-tab="1" role="tab" tabindex="0" aria-controls="semester-1-tab" aria-expanded="false">
-                            
-                                                        
-                                                            <span class="eael-tab-title title-after-icon" >Semester 1</span>                            
-                                                    </li>
-                                            <li id="semester-2" class="inactive eael-tab-item-trigger eael-tab-nav-item" aria-selected="false" data-tab="2" role="tab" tabindex="-1" aria-controls="semester-2-tab" aria-expanded="false">
-                            
-                                                        
-                                                            <span class="eael-tab-title title-after-icon" >Semester 2</span>                            
-                                                    </li>
-                                            <li id="semester-3" class="inactive eael-tab-item-trigger eael-tab-nav-item" aria-selected="false" data-tab="3" role="tab" tabindex="-1" aria-controls="semester-3-tab" aria-expanded="false">
-                            
-                                                        
-                                                            <span class="eael-tab-title title-after-icon" >Semester 3</span>                            
-                                                    </li>
-                                            <li id="semester-4" class="inactive eael-tab-item-trigger eael-tab-nav-item" aria-selected="false" data-tab="4" role="tab" tabindex="-1" aria-controls="semester-4-tab" aria-expanded="false">
-                            
-                                                                                                                            
-                                                            <span class="eael-tab-title title-after-icon" >Semester 4</span>                            
-                                                    </li>
-                                    </ul>
-            </div>
-            
-            <div class="eael-tabs-content">
-		        
-                    <div id="semester-1-tab" class="clearfix eael-tab-content-item inactive" data-title-link="semester-1-tab">
-				        <div>
-<div class="row">
-<div class="col-12 col-s-9">
-<h5 class="gradient-text">The art of Problem solving and decision making.</h5>
-<ul>
- 	<li>Live Projects <span class="gradient-text" style="font-size: 16px;">[Adopt a real startup and work with their real time and real world problem statements].</span></li>
- 	<li>International Courses and Certifications.</li>
-</ul>
-</div>
-</div>
-</div>                    </div>
-		        
-                    <div id="semester-2-tab" class="clearfix eael-tab-content-item inactive" data-title-link="semester-2-tab">
-				        <div>
-<div class="row">
-<div class="col-12 col-s-9">
-<h5 class="gradient-text">The art of strategy creation and execution.</h5>
-<ul>
- 	<li>Business Bay <span class="gradient-text" style="font-size: 16px;">[Understand the nuances of businesses with drop shipping challenge].</span></li>
- 	<li>International Courses and Certifications.</li>
-</ul>
-</div>
-</div>
-</div>                    </div>
-		        
-                    <div id="semester-3-tab" class="clearfix eael-tab-content-item inactive" data-title-link="semester-3-tab">
-				        <div>
-<div class="row">
-<div class="col-12 col-s-9">
-<h5 class="gradient-text">The smart manager of the smarter future.</h5>
-<ul>
- 	<li>Living Labs <span class="gradient-text" style="font-size: 16px;"> [Adopt a real time startup for 1 semester and be in the real-world environment where users and businesses collaborate to create innovative solutions].</span></li>
- 	<li>International Courses and Certifications.</li>
-</ul>
-</div>
-</div>
-</div>                    </div>
-		        
-                    <div id="semester-4-tab" class="clearfix eael-tab-content-item inactive" data-title-link="semester-4-tab">
-				        <div>
-<div class="row">
-<div class="col-12 col-s-9">
-<h5 class="gradient-text">Master the Art of Business Administration.</h5>
-<ul>
- 	<li>Work on a real world and real time problem statement with an MNC that will help you master your major.</li>
-</ul>
-</div>
-</div>
-</div>                    </div>
-		                    </div>
+<section class="rgu-panel rgu-panel--plum rgu-spotlight rgu-section">
+    <div class="rgu-container">
+        <div class="rgu-head-center rgu-reveal">
+            <span class="rgu-eyebrow rgu-eyebrow--dark"><span class="rgu-eyebrow-dot"></span> 4-Semester Executive Journey</span>
+            <h2 class="rgu-title">Learning Beyond <span class="rgu-title-gradient">Classroom</span></h2>
+            <p class="rgu-subtitle">Every semester immerses you in real startups, live commerce challenges, and MNC problem statements.</p>
         </div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-97e44c3 elementor-widget elementor-widget-spacer" data-id="97e44c3" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-					</div>
-		</div>
-					</div>
-		</section>
+
+        <div class="rgu-exec-roadmap" style="margin-bottom: 30px;">
+            <article class="rgu-exec-step rgu-reveal">
+                <span class="rgu-exec-step__num">Semester 1</span>
+                <h4>Problem Solving &amp; Live Startups</h4>
+                <p>The art of problem solving and decision making. Live Projects: adopt a real startup and work on real-time problem statements, plus international certifications.</p>
+            </article>
+
+            <article class="rgu-exec-step rgu-reveal">
+                <span class="rgu-exec-step__num">Semester 2</span>
+                <h4>Strategy &amp; Business Bay</h4>
+                <p>The art of strategy creation and execution. Business Bay: understand the nuances of commerce through a live drop-shipping challenge and global certifications.</p>
+            </article>
+
+            <article class="rgu-exec-step rgu-reveal">
+                <span class="rgu-exec-step__num">Semester 3</span>
+                <h4>Living Labs Immersion</h4>
+                <p>The smart manager of the smarter future. Living Labs: adopt a real-time startup for 1 full semester where users and businesses co-create innovative solutions.</p>
+            </article>
+
+            <article class="rgu-exec-step rgu-reveal">
+                <span class="rgu-exec-step__num">Semester 4</span>
+                <h4>MNC Mastery Capstone</h4>
+                <p>Master the Art of Business Administration by solving a real-world, real-time problem statement directly with an MNC to cement your major.</p>
+            </article>
+        </div>
+
+        <div class="rgu-exec-roadmap">
+            <article class="rgu-exec-step rgu-reveal">
+                <span class="rgu-exec-step__num">How We Train 01</span>
+                <h4>Pre-Defined Programme Journey</h4>
+                <p>Structured curriculum with clear milestones, sequential skill path, and regular progress assessments.</p>
+            </article>
+            <article class="rgu-exec-step rgu-reveal">
+                <span class="rgu-exec-step__num">How We Train 02</span>
+                <h4>Student-Led Activities</h4>
+                <p>Opportunities to take initiative through interest-driven projects that build leadership.</p>
+            </article>
+            <article class="rgu-exec-step rgu-reveal">
+                <span class="rgu-exec-step__num">How We Train 03</span>
+                <h4>Skill-Oriented Monthly Challenge</h4>
+                <p>Monthly challenges targeting specific skills in a competitive yet collaborative environment.</p>
+            </article>
+            <article class="rgu-exec-step rgu-reveal">
+                <span class="rgu-exec-step__num">How We Train 04</span>
+                <h4>Industrial Pilot Projects</h4>
+                <p>Real-world projects simulating industry scenarios with direct expert guidance.</p>
+            </article>
+        </div>
+    </div>
+</section>

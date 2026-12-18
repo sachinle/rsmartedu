@@ -1,16 +1,24 @@
-{{--
-    "Enquire Now!" side button and pop-up form. Takes the place of the hosted
-    enquiry widget the WordPress site used. Text: resources/data/site.php.
---}}
-@php($enquiry = app(\App\Support\ContentRepository::class)->get('site')['enquiry'])
-
-<button type="button" class="rs-enquiry-button" data-enquiry-open aria-haspopup="dialog" aria-controls="rs-enquiry">{{ $enquiry['button'] }}</button>
-
-<div class="rs-enquiry" id="rs-enquiry" role="dialog" aria-modal="true" aria-labelledby="rs-enquiry-title" @unless (session('enquiry.status') || $errors->enquiry->any()) hidden @endunless>
-    <div class="rs-enquiry__backdrop" data-enquiry-close></div>
-    <div class="rs-enquiry__panel">
-        <button type="button" class="rs-enquiry__close" data-enquiry-close aria-label="Close">&times;</button>
-        <h2 class="rs-enquiry__title" id="rs-enquiry-title" style="color: {{ $enquiry['title_color'] }}">{{ $enquiry['title'] }}</h2>
-        @include('partials.enquiry-form', ['idPrefix' => 'enquiry'])
-    </div>
+<div class="modal" id="enquiryModal" role="dialog" aria-modal="true" aria-labelledby="enqTitle">
+  <div class="box">
+    <button class="close" type="button" aria-label="Close" onclick="closeEnquiry()">×</button>
+    <h3 id="enqTitle">Secure your spot</h3>
+    <p class="note" style="margin-top:0">Share your details and our admissions team will get back to you.</p>
+    <form class="enquiry" method="post" action="{{ route('enquiries.store') }}" data-rs-enquiry-form>
+      @csrf
+      <label>Full name <input required name="name" autocomplete="name"></label>
+      <label>Email <input required type="email" name="email" autocomplete="email"></label>
+      <label>Mobile number <input required type="tel" name="phone" autocomplete="tel"></label>
+      <label>Programme
+        <select required name="course">
+          <option value="">Select a programme</option>
+          <option value="Arts & Science">Arts &amp; Science</option>
+          <option value="Engineering">Engineering</option>
+          <option value="Management">Management</option>
+        </select>
+      </label>
+      <label>City <input name="city"></label>
+      <button class="btn" type="submit">Submit enquiry</button>
+      <div class="rs-form-status" data-rs-enquiry-status style="display:none;"></div>
+    </form>
+  </div>
 </div>

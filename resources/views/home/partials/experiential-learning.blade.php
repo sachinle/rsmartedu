@@ -1,91 +1,72 @@
-<section class="elementor-section elementor-top-section elementor-element elementor-element-44b15a5 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="44b15a5" data-element_type="section">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-no">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-4d506c1" data-id="4d506c1" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-1fc6bc3 elementor-widget elementor-widget-spacer" data-id="1fc6bc3" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-e7181cd elementor-widget elementor-widget-ucaddon_gradient_text_effect" data-id="e7181cd" data-element_type="widget" data-widget_type="ucaddon_gradient_text_effect.default">
-				<div class="elementor-widget-container">
-					
-<!-- start Gradient Text Effect -->
-<style>/* widget: Gradient Text Effect */
+<section class="rgu-panel rgu-panel--sky rgu-section">
+    <div class="rgu-container">
+        <div class="rgu-head-center rgu-reveal">
+            <span class="rgu-eyebrow"><span class="rgu-eyebrow-dot"></span> Our Approach &amp; Mentorship</span>
+            <h2 class="rgu-title">
+                Four Ways of Learning, <span class="rgu-title-gradient">One Model of Growth</span>
+            </h2>
+            <p class="rgu-subtitle">
+                Corporate heads — including CEOs, CXOs, and CTOs — deliver live sessions that show leadership in practice, backed by three dedicated competency mentors.
+            </p>
+        </div>
 
-#uc_gradient_text_effect_elementor_e7181cd .ue_gradient_text{
-  color: #F7681B;
-}
+        <div class="rgu-timeline" style="grid-template-columns: repeat(4, 1fr); margin-bottom: 34px;">
+            <div class="rgu-step-node rgu-reveal">
+                <div class="rgu-step-node__medal">
+                    <img src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165044-150x150.png') }}" alt="Experiential learning">
+                    <span class="rgu-step-node__badge">01</span>
+                </div>
+                <h3>Experiential Learning</h3>
+                <p>Learning through real work and practical application.</p>
+            </div>
 
-@supports ((background-clip: text) or (-webkit-background-clip: text)) and ((text-fill-color: transparent) or (-webkit-text-fill-color: transparent)) {
-  #uc_gradient_text_effect_elementor_e7181cd .ue_gradient_text{
-    background-image: linear-gradient(
-      58deg,
-      #F7681B 0%,
-      #5F00FF 100%
-    );
-    background-size: cover;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-fill-color: transparent;
-    display:inline-block;
-    
-  }
-  #uc_gradient_text_effect_elementor_e7181cd .ue_gradient_text::selection {
-    -webkit-text-fill-color: #474747;
-  }
-}
+            <div class="rgu-step-node rgu-reveal">
+                <div class="rgu-step-node__medal">
+                    <img src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165410-150x150.png') }}" alt="Peer learning">
+                    <span class="rgu-step-node__badge">02</span>
+                </div>
+                <h3>Peer Learning</h3>
+                <p>Collaborative problem-solving with peers.</p>
+            </div>
 
-</style>
+            <div class="rgu-step-node rgu-reveal">
+                <div class="rgu-step-node__medal">
+                    <img src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165044-150x150.png') }}" alt="Self learning">
+                    <span class="rgu-step-node__badge">03</span>
+                </div>
+                <h3>Self Learning</h3>
+                <p>Ownership of progress and personal interests.</p>
+            </div>
 
-<div id="uc_gradient_text_effect_elementor_e7181cd" class="ue-text">
-  <span class="ue_beginning_text"> </span> 
-  <span class="ue_gradient_text"> How  R-Smart bring Experiential <br/>Learning  to Life ? </span>
-  <span class="ue_ending_text">  </span>
-</div>
-<!-- end Gradient Text Effect -->				</div>
-				</div>
-				<section class="elementor-section elementor-inner-section elementor-element elementor-element-027a213 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="027a213" data-element_type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-c8fbac8" data-id="c8fbac8" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-9c1712d elementor-position-left elementor-vertical-align-middle elementor-widget__width-initial elementor-widget elementor-widget-image-box" data-id="9c1712d" data-element_type="widget" data-widget_type="image-box.default">
-				<div class="elementor-widget-container">
-					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><img decoding="async" width="150" height="150" src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165044-150x150.png') }}" class="attachment-thumbnail size-thumbnail wp-image-3602" alt="" /></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">New-Age Specialization</h3><p class="elementor-image-box-description">To prepare students for the industry, learning is integrated with specific skill competencies, with regular monitoring.</p></div></div>				</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-9315e8e" data-id="9315e8e" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-ed7cb19 elementor-position-left elementor-vertical-align-middle elementor-widget elementor-widget-image-box" data-id="ed7cb19" data-element_type="widget" data-widget_type="image-box.default">
-				<div class="elementor-widget-container">
-					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><img decoding="async" width="150" height="150" src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165410-150x150.png') }}" class="attachment-thumbnail size-thumbnail wp-image-3607" alt="" /></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Collaborative Learning</h3><p class="elementor-image-box-description">Classroom follows a task-based learning agenda, providing peer learning opportunities for improvement.</p></div></div>				</div>
-				</div>
-					</div>
-		</div>
-				<div class="elementor-column elementor-col-33 elementor-inner-column elementor-element elementor-element-f070c63" data-id="f070c63" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-ef8b983 elementor-position-left elementor-vertical-align-middle elementor-widget elementor-widget-image-box" data-id="ef8b983" data-element_type="widget" data-widget_type="image-box.default">
-				<div class="elementor-widget-container">
-					<div class="elementor-image-box-wrapper"><figure class="elementor-image-box-img"><img decoding="async" width="150" height="150" src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165044-150x150.png') }}" class="attachment-thumbnail size-thumbnail wp-image-3602" alt="" /></figure><div class="elementor-image-box-content"><h3 class="elementor-image-box-title">Hybrid Learning Hub</h3><p class="elementor-image-box-description">Hybrid Learning Hub integrates the wisdom of top-tier universities and companies into the classroom.
-</p></div></div>				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<div class="elementor-element elementor-element-def6ab6 elementor-widget elementor-widget-spacer" data-id="def6ab6" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
+            <div class="rgu-step-node rgu-reveal">
+                <div class="rgu-step-node__medal">
+                    <img src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165410-150x150.png') }}" alt="Collaborative learning">
+                    <span class="rgu-step-node__badge">04</span>
+                </div>
+                <h3>Collaborative Learning</h3>
+                <p>Shared projects that build teamwork.</p>
+            </div>
+        </div>
+
+        <div class="rgu-head-center rgu-reveal" style="margin-bottom: 20px;">
+            <h3 style="margin:0;">Three Dedicated <span class="rgu-title-gradient">Competency Mentors</span></h3>
+        </div>
+        <div class="rgu-bento-3 rgu-reveal">
+            <article class="rgu-highlight-card">
+                <span class="rgu-prog-card__badge">Mentor 1</span>
+                <h3>Portfolio Building</h3>
+                <p>Professional portfolio, personal brand and leadership qualities.</p>
+            </article>
+            <article class="rgu-highlight-card">
+                <span class="rgu-prog-card__badge">Mentor 2</span>
+                <h3>Life Skills</h3>
+                <p>Communication and essential professional capabilities.</p>
+            </article>
+            <article class="rgu-highlight-card">
+                <span class="rgu-prog-card__badge">Mentor 3</span>
+                <h3>Expertise Elevation</h3>
+                <p>Technical expertise in the evolving world of technology.</p>
+            </article>
+        </div>
+    </div>
+</section>

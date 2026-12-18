@@ -1,318 +1,93 @@
-<section class="elementor-section elementor-top-section elementor-element elementor-element-b3b3bf7 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="b3b3bf7" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ddcf448" data-id="ddcf448" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-ae74f37 elementor-widget elementor-widget-spacer" data-id="ae74f37" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<div class="elementor-element elementor-element-e82eba0 elementor-widget elementor-widget-ucaddon_gradient_text_effect" data-id="e82eba0" data-element_type="widget" data-widget_type="ucaddon_gradient_text_effect.default">
-				<div class="elementor-widget-container">
-					
-<!-- start Gradient Text Effect -->
-<style>/* widget: Gradient Text Effect */
+<section class="rgu-panel rgu-panel--warm rgu-section">
+    <div class="rgu-container">
+        <div class="rgu-why-grid" style="margin-bottom: 38px;">
+            <div>
+                <div class="rgu-reveal" style="margin-bottom: 20px;">
+                    <span class="rgu-eyebrow"><span class="rgu-eyebrow-dot"></span> What Sets Us Apart</span>
+                    <h2 class="rgu-title">
+                        Distinctive Features &amp; <span class="rgu-title-gradient">Skill Mapping</span>
+                    </h2>
+                    <p class="rgu-subtitle">
+                        Click or explore each pillar to see how our SEZ campus, 16 certifications, and competency mapping prepare you for global careers.
+                    </p>
+                </div>
 
-#uc_gradient_text_effect_elementor_e82eba0 .ue_gradient_text{
-  color: #F7681B;
-}
+                <div class="rgu-way-list rgu-reveal">
+                    <div class="rgu-way-item is-active"
+                         data-img="{{ storage_asset('assets/images/2024/01/IMG_3963-scaled.jpg') }}"
+                         data-title="Live Sessions from CEOs, CXOs & CTOs"
+                         data-desc="Corporate leaders teach live, showing leadership in practice, alongside 60+ IT companies and 4,000+ IT professionals inside the campus SEZ (developed by Span Ventures, inc. 04.01.2005).">
+                        <img src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165213.png') }}" alt="Live Leadership">
+                        <div>
+                            <h4>Live Sessions from CEOs, CXOs &amp; CTOs</h4>
+                            <p>Working IT park with 60+ companies &amp; 4,000+ professionals.</p>
+                        </div>
+                    </div>
 
-@supports ((background-clip: text) or (-webkit-background-clip: text)) and ((text-fill-color: transparent) or (-webkit-text-fill-color: transparent)) {
-  #uc_gradient_text_effect_elementor_e82eba0 .ue_gradient_text{
-    background-image: linear-gradient(
-      58deg,
-      #F7681B 0%,
-      #5F00FF 100%
-    );
-    background-size: cover;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-fill-color: transparent;
-    display:inline-block;
-    
-  }
-  #uc_gradient_text_effect_elementor_e82eba0 .ue_gradient_text::selection {
-    -webkit-text-fill-color: #474747;
-  }
-}
+                    <div class="rgu-way-item"
+                         data-img="{{ storage_asset('assets/images/2025/02/experienical.jpg') }}"
+                         data-title="16 Certifications & Pooled Cloud Toolkits"
+                         data-desc="16 certifications on the B.E. track from IBM, Meta, Google, AWS, Palo Alto Networks & DeepLearning.AI, plus pooled AWS, Google Cloud, Hostinger, MongoDB, Udemy & Coursera Premium.">
+                        <img src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165354.png') }}" alt="Certifications & Cloud Tools">
+                        <div>
+                            <h4>16 Certifications &amp; Pooled Cloud Tools</h4>
+                            <p>AWS, Google Cloud, MongoDB, Udemy &amp; Coursera Premium.</p>
+                        </div>
+                    </div>
 
-</style>
+                    <div class="rgu-way-item"
+                         data-img="{{ storage_asset('assets/images/2025/02/hub.jpg') }}"
+                         data-title="Monthly Skill Challenges & Competency Mapping"
+                         data-desc="Critical Thinking, Tech Aptitude, Developer Stack, Data Engineering, Cybersecurity, and Prompt Engineering — sharpened through monthly challenges.">
+                        <img src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165044.png') }}" alt="Competency Mapping">
+                        <div>
+                            <h4>Monthly Challenges &amp; 6 Competency Tracks</h4>
+                            <p>Dev Stack, Data Engineering, Cybersecurity &amp; Prompt Engineering.</p>
+                        </div>
+                    </div>
 
-<div id="uc_gradient_text_effect_elementor_e82eba0" class="ue-text">
-  <span class="ue_beginning_text"> </span> 
-  <span class="ue_gradient_text"> Why  R-Smart ? </span>
-  <span class="ue_ending_text">  </span>
-</div>
-<!-- end Gradient Text Effect -->				</div>
-				</div>
-				<section class="elementor-section elementor-inner-section elementor-element elementor-element-c99adaf elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="c99adaf" data-element_type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-a8f06c0" data-id="a8f06c0" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-ab6fa60 elementor-widget elementor-widget-ucaddon_carousel_flip_box" data-id="ab6fa60" data-element_type="widget" data-widget_type="ucaddon_carousel_flip_box.default">
-				<div class="elementor-widget-container">
-					
-<!-- start Flip Box Carousel -->
-		<link id='owl-carousel-css' href='{{ asset('vendor/unlimited-elements/assets_libraries/owl-carousel-new/assets/owl.carousel.css') }}' type='text/css' rel='stylesheet' >
-		<link id='uc_ac_assets_file_ue_flipbox_styles_css_12033-css' href='{{ asset('vendor/unlimited-elements/ac_assets/carousel_flip_box/ue-flipbox-styles.css') }}' type='text/css' rel='stylesheet' >
+                    <div class="rgu-way-item"
+                         data-img="{{ storage_asset('assets/images/admission/about-img.jpg') }}"
+                         data-title="Entrepreneurship Track: YES & AIC RAISE"
+                         data-desc="The YES programme and access to 75+ incubated startups through AIC RAISE (Atal Innovation Mission, NITI Aayog).">
+                        <img src="{{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165213.png') }}" alt="Entrepreneurship">
+                        <div>
+                            <h4>Entrepreneurship Track (YES + AIC RAISE)</h4>
+                            <p>Direct access to 75+ incubated startups in campus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-<style>/* widget: Flip Box Carousel */
-
-.ue-flipbox-carousel{
-  min-height:1px;
-}
-
-/* carousel type owl */
-  #uc_carousel_flip_box_elementor_ab6fa60 .owl-stage-outer{
-    display: block;
-  }
-
-  #uc_carousel_flip_box_elementor_ab6fa60 .owl-nav .owl-prev{
-    position:absolute;
-    display:inline-block;
-    text-align:center;
-    outline:none;
-  }
-
-  #uc_carousel_flip_box_elementor_ab6fa60 .owl-nav .owl-next{
-    position:absolute;
-    display:inline-block;
-    text-align:center;
-    outline:none;
-  }
-
-  #uc_carousel_flip_box_elementor_ab6fa60 .owl-dots {
-    display: block;
-    overflow:hidden;
-    text-align:center;
-  }
-
-  #uc_carousel_flip_box_elementor_ab6fa60 .owl-dot {
-    border-radius:50%;
-    display:inline-block;
-  }
-/* end carousel type owl */
-
-/* carosuel type marquee */
-/* end carousel type marquee */
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box__panel.ue-flip-box__panel--front,
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box__panel.ue-flip-box__panel--back {
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden; 
-}
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box__panel--back .ue_btn{
-	display: inline-block;
-}
-
- 
-
-	        #uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box__panel__wrapper { 
-            transform: translateZ(90px) scale(0.91);
-            transform-style: preserve-3d;
-        }	
-    
-
-
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box__panel--front-overlay{
-  position:absolute;
-  top:0;
-  bottom:0;
-  right:0;
-  left:0;
-  z-index:-1;
-}
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box__panel--back-overlay{
-  position:absolute;
-  top:0;
-  bottom:0;
-  right:0;
-  left:0;
-  z-index:-1;
-}
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box{
-  transition:0.3s;
-  }
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box-1 .ue-flip-box__panel--front    {
-      background-image:url({{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165213.png') }});
-      background-repeat:no-repeat;
-    } 
-
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box-2 .ue-flip-box__panel--front    {
-      background-image:url({{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165354.png') }});
-      background-repeat:no-repeat;
-    } 
-
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box-3 .ue-flip-box__panel--front    {
-      background-image:url({{ storage_asset('assets/images/2024/01/IMG_3963-scaled.jpg') }});
-      background-repeat:no-repeat;
-    } 
-
-
-#uc_carousel_flip_box_elementor_ab6fa60 .ue-flip-box-4 .ue-flip-box__panel--front    {
-      background-image:url({{ storage_asset('assets/images/2025/02/Screenshot-2025-02-03-165044.png') }});
-      background-repeat:no-repeat;
-    } 
-
-
-
-
-</style>
-
-<div class="ue-flipbox-carousel" >
-  
-        <div class="ue-carousel owl-carousel uc-items-wrapper  " id="uc_carousel_flip_box_elementor_ab6fa60"  >
-       
-<div class="ue-flip-box ue-flip-box-1 elementor-repeater-item-9824431 " id="uc_carousel_flip_box_elementor_ab6fa60_item1">
-  
-      <div class="ue-flip-box__container uc-hide flip_left ue-flip-box__container--hover">
-      
-    <div class="ue-flip-box__panel ue-flip-box__panel--front elementor-repeater-item-9824431">
-      <div class="ue-flip-box__panel--front-overlay"></div>
-            <div class="ue-flip-box__panel__wrapper">
-        <div class="ue-flip-box__panel__content">
-          	<div class="ue-flip-box__panel__element ue-flip-box__image"><img decoding="async" src=""  /></div>                        <div class="ue-flip-box__panel__element ue-flip-box__title">Global Exposure</div>                                  
+            <div class="rgu-way-stage rgu-reveal">
+                <img id="rgu-way-img" src="{{ storage_asset('assets/images/2024/01/IMG_3963-scaled.jpg') }}" alt="The R-Smart Way">
+                <div class="rgu-way-stage__caption">
+                    <strong id="rgu-way-title">Live Sessions from CEOs, CXOs &amp; CTOs</strong>
+                    <span id="rgu-way-desc">Corporate leaders teach live, showing leadership in practice, alongside 60+ IT companies and 4,000+ IT professionals inside the campus SEZ.</span>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>	
-    
-    <div  class="ue-flip-box__panel ue-flip-box__panel--back">
-      <div class="ue-flip-box__panel--back-overlay"></div>
-            <div class="ue-flip-box__panel__wrapper">
-        <div class="ue-flip-box__panel__content">
 
-                    <div class="ue-flip-box__panel__element ue-flip-box__title">Global Exposure</div>                    <div class="ue-flip-box__panel__element ue-flip-box__description">The curriculum gives students exposure to global best practices and enables them to understand the international landscape & trends of their respective fields.</div>                    
-                    
+        <div class="rgu-head-center rgu-reveal" style="margin-bottom: 18px;">
+            <h3 style="margin:0;">Discover the <span class="rgu-title-gradient">Institution</span></h3>
         </div>
-      </div>
+        <div class="rgu-bento-3 rgu-reveal" style="grid-template-columns: repeat(4, 1fr);">
+            <a href="{{ route('campus') }}" class="rgu-highlight-card" style="text-decoration:none;">
+                <h3>Campus &amp; Toolkits</h3>
+                <p>Hubs, toolkits, 16 certifications, AIC RAISE &amp; campus life.</p>
+            </a>
+            <a href="{{ route('team') }}" class="rgu-highlight-card" style="text-decoration:none;">
+                <h3>Our Team</h3>
+                <p>Technical, cloud, data, training &amp; soft-skills coaches.</p>
+            </a>
+            <a href="{{ route('placements') }}" class="rgu-highlight-card" style="text-decoration:none;">
+                <h3>Placements</h3>
+                <p>Top packages (₹41L Autodesk, ₹35L ServiceNow) &amp; 65+ recruiters.</p>
+            </a>
+            <a href="{{ route('admission') }}" class="rgu-highlight-card" style="text-decoration:none;">
+                <h3>Admissions &amp; Fees</h3>
+                <p>Fee structure and the 8-step admission process.</p>
+            </a>
+        </div>
     </div>
-    
-  </div>
-  
-        
-        
-</div>
-
-<div class="ue-flip-box ue-flip-box-2 elementor-repeater-item-be5aee8 " id="uc_carousel_flip_box_elementor_ab6fa60_item2">
-  
-      <div class="ue-flip-box__container uc-hide flip_left ue-flip-box__container--hover">
-      
-    <div class="ue-flip-box__panel ue-flip-box__panel--front elementor-repeater-item-be5aee8">
-      <div class="ue-flip-box__panel--front-overlay"></div>
-            <div class="ue-flip-box__panel__wrapper">
-        <div class="ue-flip-box__panel__content">
-          	<div class="ue-flip-box__panel__element ue-flip-box__image"><img decoding="async" src=""  /></div>                        <div class="ue-flip-box__panel__element ue-flip-box__title">Hands-On Learning & Skill Development</div>                                  
-        </div>
-      </div>
-    </div>	
-    
-    <div  class="ue-flip-box__panel ue-flip-box__panel--back">
-      <div class="ue-flip-box__panel--back-overlay"></div>
-            <div class="ue-flip-box__panel__wrapper">
-        <div class="ue-flip-box__panel__content">
-
-                    <div class="ue-flip-box__panel__element ue-flip-box__title">Hands-On Learning & Skill Development</div>                    <div class="ue-flip-box__panel__element ue-flip-box__description">The RSmart Curriculum focuses on practical learning, incorporating internships, project work, workshops, and hands-on experiences.</div>                    
-                    
-        </div>
-      </div>
-    </div>
-    
-  </div>
-  
-        
-        
-</div>
-
-<div class="ue-flip-box ue-flip-box-3 elementor-repeater-item-3b910e9 " id="uc_carousel_flip_box_elementor_ab6fa60_item3">
-  
-      <div class="ue-flip-box__container uc-hide flip_left ue-flip-box__container--hover">
-      
-    <div class="ue-flip-box__panel ue-flip-box__panel--front elementor-repeater-item-3b910e9">
-      <div class="ue-flip-box__panel--front-overlay"></div>
-            <div class="ue-flip-box__panel__wrapper">
-        <div class="ue-flip-box__panel__content">
-          	<div class="ue-flip-box__panel__element ue-flip-box__image"><img decoding="async" src=""  /></div>                        <div class="ue-flip-box__panel__element ue-flip-box__title">Industry-Aligned Curriculum</div>                                  
-        </div>
-      </div>
-    </div>	
-    
-    <div  class="ue-flip-box__panel ue-flip-box__panel--back">
-      <div class="ue-flip-box__panel--back-overlay"></div>
-            <div class="ue-flip-box__panel__wrapper">
-        <div class="ue-flip-box__panel__content">
-
-                    <div class="ue-flip-box__panel__element ue-flip-box__title">Industry-Aligned Curriculum</div>                    <div class="ue-flip-box__panel__element ue-flip-box__description">RSmart focuses on the latest trends and technological advancements, ensuring students gain skills in demand in the job market.</div>                    
-                    
-        </div>
-      </div>
-    </div>
-    
-  </div>
-  
-        
-        
-</div>
-
-<div class="ue-flip-box ue-flip-box-4 elementor-repeater-item-2a4b6cd " id="uc_carousel_flip_box_elementor_ab6fa60_item4">
-  
-      <div class="ue-flip-box__container uc-hide flip_left ue-flip-box__container--hover">
-      
-    <div class="ue-flip-box__panel ue-flip-box__panel--front elementor-repeater-item-2a4b6cd">
-      <div class="ue-flip-box__panel--front-overlay"></div>
-            <div class="ue-flip-box__panel__wrapper">
-        <div class="ue-flip-box__panel__content">
-          	<div class="ue-flip-box__panel__element ue-flip-box__image"><img decoding="async" src=""  /></div>                        <div class="ue-flip-box__panel__element ue-flip-box__title">Interdisciplinary Approach</div>                                  
-        </div>
-      </div>
-    </div>	
-    
-    <div  class="ue-flip-box__panel ue-flip-box__panel--back">
-      <div class="ue-flip-box__panel--back-overlay"></div>
-            <div class="ue-flip-box__panel__wrapper">
-        <div class="ue-flip-box__panel__content">
-
-                    <div class="ue-flip-box__panel__element ue-flip-box__title">Interdisciplinary Approach</div>                    <div class="ue-flip-box__panel__element ue-flip-box__description">Students are encouraged to pursue courses across various disciplines, especially in the engineering, management & science domains.</div>                    
-                    
-        </div>
-      </div>
-    </div>
-    
-  </div>
-  
-        
-        
-</div>
-
-    </div>
-      
-        
-  
-</div>
-<!-- end Flip Box Carousel -->				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<div class="elementor-element elementor-element-3371c07 elementor-widget elementor-widget-spacer" data-id="3371c07" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
+</section>

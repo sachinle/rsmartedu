@@ -25,6 +25,10 @@ Route::get('/{programme}', ProgrammeController::class)
 
 Route::get('/admission-2026-27', AdmissionController::class)->name('admission');
 
+Route::view('/campus', 'campus.index')->name('campus');
+Route::view('/placements', 'placements.index')->name('placements');
+Route::view('/team', 'team.index')->name('team');
+
 Route::get('/contact-us', [ContactController::class, 'show'])->name('contact');
 Route::post('/contact-us', [ContactController::class, 'store'])
     ->middleware('throttle:10,1')

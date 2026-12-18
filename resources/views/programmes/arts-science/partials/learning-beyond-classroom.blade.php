@@ -1,263 +1,96 @@
-<section class="elementor-section elementor-top-section elementor-element elementor-element-054c9a6 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="054c9a6" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-							<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-ba8e729" data-id="ba8e729" data-element_type="column" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-1212a55 elementor-widget elementor-widget-spacer" data-id="1212a55" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-				<section class="elementor-section elementor-inner-section elementor-element elementor-element-47d8f1d elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="47d8f1d" data-element_type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-539d1c0" data-id="539d1c0" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-b1edad4 elementor-widget elementor-widget-ucaddon_gradient_text_effect" data-id="b1edad4" data-element_type="widget" data-widget_type="ucaddon_gradient_text_effect.default">
-				<div class="elementor-widget-container">
-					
-<!-- start Gradient Text Effect -->
-<style>/* widget: Gradient Text Effect */
+@php
+    $semesters = [
+        'sem1' => [
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-lightbulb', 'title' => 'Design Thinking', 'tone' => ''],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-code', 'title' => 'Computational Thinking & Logic', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-terminal', 'title' => 'HackerEarth: Python Intermediate', 'tone' => ''],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-database', 'title' => 'SQL Developer', 'tone' => 'rgu-sticky-note--plum'],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-compass', 'title' => 'Diverse Career Paths: Skill Sets', 'tone' => ''],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-share-alt', 'title' => 'Professional Networking: LinkedIn', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-laptop-code', 'title' => 'IDE Versatility', 'tone' => ''],
+        ],
+        'sem2' => [
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-code', 'title' => 'HTML, CSS, Bootstrap & JS', 'tone' => ''],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-project-diagram', 'title' => 'HackerEarth: Data Structures', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-chart-bar', 'title' => 'Excel and Analytics', 'tone' => ''],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-pen-nib', 'title' => 'Technical Blogging', 'tone' => 'rgu-sticky-note--plum'],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-network-wired', 'title' => 'CCNA: Module 1', 'tone' => ''],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-chart-pie', 'title' => 'Business Intelligence Visualization', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-coffee', 'title' => 'Mastering Java & IoT', 'tone' => ''],
+            ['cat' => 'Domain Excellence', 'icon' => 'fa-award', 'title' => 'IBM Data Science / Full Stack SD', 'tone' => 'rgu-sticky-note--plum'],
+            ['cat' => 'Campus Challenge', 'icon' => 'fa-trophy', 'title' => 'Hackathons & Open Source', 'tone' => ''],
+        ],
+        'sem3' => [
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-code-branch', 'title' => 'HackerRank: Algorithms', 'tone' => ''],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-layer-group', 'title' => 'Advanced JS (React, Vue)', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-code', 'title' => 'Git & Version Control', 'tone' => ''],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-server', 'title' => 'Python Full Stack & Java', 'tone' => 'rgu-sticky-note--plum'],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-mobile-alt', 'title' => 'Mobile Dev: Flutter', 'tone' => ''],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-network-wired', 'title' => 'Computer Networking & YES', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Domain Excellence', 'icon' => 'fa-award', 'title' => 'IBM Data Science / Full Stack SD', 'tone' => ''],
+            ['cat' => 'Campus Challenge', 'icon' => 'fa-trophy', 'title' => 'Competitive Coding & Hackathons', 'tone' => 'rgu-sticky-note--plum'],
+        ],
+        'sem4' => [
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-robot', 'title' => 'Prompt Engineering & TensorFlow', 'tone' => ''],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-brain', 'title' => 'Algorithms Specialization', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Academic Mandate', 'icon' => 'fa-laptop-code', 'title' => 'Mastering Java & Python Stack', 'tone' => ''],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-tasks', 'title' => 'Agile Methodology & CCNA Mod 2', 'tone' => 'rgu-sticky-note--plum'],
+            ['cat' => 'Domain Excellence', 'icon' => 'fa-certificate', 'title' => "Google's Data Analytics / IBM AI Dev", 'tone' => ''],
+            ['cat' => 'Campus Challenge', 'icon' => 'fa-trophy', 'title' => 'Hackathons, Open Source & Conferences', 'tone' => 'rgu-sticky-note--sky'],
+        ],
+        'sem56' => [
+            ['cat' => 'Capstone', 'icon' => 'fa-briefcase', 'title' => 'Career Readiness Programme', 'tone' => 'rgu-sticky-note--plum'],
+            ['cat' => 'Capstone', 'icon' => 'fa-building', 'title' => 'Full-Time Industry Internship', 'tone' => ''],
+            ['cat' => 'Capstone', 'icon' => 'fa-rocket', 'title' => 'Live Placement Drives', 'tone' => 'rgu-sticky-note--sky'],
+        ],
+        'cyber' => [
+            ['cat' => 'Sem I & II', 'icon' => 'fa-code', 'title' => 'Design Thinking, Python & Data Structures', 'tone' => ''],
+            ['cat' => 'Sem III & IV', 'icon' => 'fa-cubes', 'title' => 'React/Vue, Blockchain & Cryptocurrency', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Domain Excellence', 'icon' => 'fa-user-secret', 'title' => 'Ethical Hacking Essentials', 'tone' => 'rgu-sticky-note--plum'],
+            ['cat' => 'Domain Excellence', 'icon' => 'fa-shield-alt', 'title' => 'Attack & Defence Fundamentals', 'tone' => ''],
+            ['cat' => 'Domain Excellence', 'icon' => 'fa-bug', 'title' => 'Penetration Testing Specialisation', 'tone' => 'rgu-sticky-note--sky'],
+            ['cat' => 'Domain Excellence', 'icon' => 'fa-certificate', 'title' => 'Google Cybersecurity Professional', 'tone' => 'rgu-sticky-note--plum'],
+            ['cat' => 'Skill Expansion', 'icon' => 'fa-network-wired', 'title' => 'CCNA Mod 1 & 2, IoT, Flutter & YES', 'tone' => ''],
+        ],
+    ];
+@endphp
 
-#uc_gradient_text_effect_elementor_b1edad4 .ue_gradient_text{
-  color: #F76E1B;
-}
+<section class="rgu-panel rgu-pinboard rgu-section">
+    <div class="rgu-container">
+        <div class="rgu-head-center rgu-reveal">
+            <span class="rgu-eyebrow rgu-eyebrow--dark"><span class="rgu-eyebrow-dot"></span> Semester Roadmap</span>
+            <h2 class="rgu-title">Learning Beyond <span class="rgu-title-gradient">Classroom</span></h2>
+            <p class="rgu-subtitle" style="margin-bottom: 24px;">
+                Every semester pins real-world tech competencies, global certifications, and hackathons onto your portfolio.
+            </p>
 
-@supports ((background-clip: text) or (-webkit-background-clip: text)) and ((text-fill-color: transparent) or (-webkit-text-fill-color: transparent)) {
-  #uc_gradient_text_effect_elementor_b1edad4 .ue_gradient_text{
-    background-image: linear-gradient(
-      90deg,
-      #F76E1B 0%,
-      #AE00FF 100%
-    );
-    background-size: cover;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-fill-color: transparent;
-    display:inline-block;
-    
-  }
-  #uc_gradient_text_effect_elementor_b1edad4 .ue_gradient_text::selection {
-    -webkit-text-fill-color: #474747;
-  }
-}
-
-</style>
-
-<div id="uc_gradient_text_effect_elementor_b1edad4" class="ue-text">
-  <span class="ue_beginning_text"> </span> 
-  <span class="ue_gradient_text"> Learning Beyond Classroom </span>
-  <span class="ue_ending_text">  </span>
-</div>
-<!-- end Gradient Text Effect -->				</div>
-				</div>
-				<div class="elementor-element elementor-element-0a8389d elementor-widget elementor-widget-eael-adv-tabs" data-id="0a8389d" data-element_type="widget" data-widget_type="eael-adv-tabs.default">
-				<div class="elementor-widget-container">
-					        <div data-scroll-on-click="no" data-scroll-speed="300" id="eael-advance-tabs-0a8389d" class="eael-advance-tabs eael-tabs-horizontal eael-tab-auto-active " data-tabid="0a8389d">
-            <div class="eael-tabs-nav">
-                <ul class="eael-tab-inline-icon" role="tablist">
-                                            <li id="semester-1" class="inactive eael-tab-item-trigger eael-tab-nav-item" aria-selected="true" data-tab="1" role="tab" tabindex="0" aria-controls="semester-1-tab" aria-expanded="false">
-                            
-                                                        
-                                                            <span class="eael-tab-title title-after-icon" >Semester 1</span>                            
-                                                    </li>
-                                            <li id="semester-2" class=" eael-tab-item-trigger eael-tab-nav-item" aria-selected="false" data-tab="2" role="tab" tabindex="-1" aria-controls="semester-2-tab" aria-expanded="false">
-                            
-                                                        
-                                                            <span class="eael-tab-title title-after-icon" >Semester 2</span>                            
-                                                    </li>
-                                            <li id="semester-3" class="inactive eael-tab-item-trigger eael-tab-nav-item" aria-selected="false" data-tab="3" role="tab" tabindex="-1" aria-controls="semester-3-tab" aria-expanded="false">
-                            
-                                                        
-                                                            <span class="eael-tab-title title-after-icon" >Semester 3</span>                            
-                                                    </li>
-                                            <li id="semester-4" class="inactive eael-tab-item-trigger eael-tab-nav-item" aria-selected="false" data-tab="4" role="tab" tabindex="-1" aria-controls="semester-4-tab" aria-expanded="false">
-                            
-                                                                                                                            
-                                                            <span class="eael-tab-title title-after-icon" >Semester 4</span>                            
-                                                    </li>
-                                            <li id="semester-5-6" class="inactive eael-tab-item-trigger eael-tab-nav-item" aria-selected="false" data-tab="5" role="tab" tabindex="-1" aria-controls="semester-5-6-tab" aria-expanded="false">
-                            
-                                                                                                                            
-                                                            <span class="eael-tab-title title-after-icon" >Semester 5 &#038; 6</span>                            
-                                                    </li>
-                                    </ul>
+            <div class="rgu-tabs" role="tablist" aria-label="Semester Curriculum">
+                <button type="button" class="rgu-tab-btn is-active" data-sem-tab="sem1">Semester 1</button>
+                <button type="button" class="rgu-tab-btn" data-sem-tab="sem2">Semester 2</button>
+                <button type="button" class="rgu-tab-btn" data-sem-tab="sem3">Semester 3</button>
+                <button type="button" class="rgu-tab-btn" data-sem-tab="sem4">Semester 4</button>
+                <button type="button" class="rgu-tab-btn" data-sem-tab="sem56">Semester 5 &amp; 6</button>
+                <button type="button" class="rgu-tab-btn" data-sem-tab="cyber">Cybersecurity Track (3 Yrs)</button>
             </div>
-            
-            <div class="eael-tabs-content">
-		        
-                    <div id="semester-1-tab" class="clearfix eael-tab-content-item inactive" data-title-link="semester-1-tab">
-				        <div>
-<div class="row">
-
-<!-- Academic Mandates Section -->
-<div class="col-6 col-s-12">
-<h5 class="gradient-text">ACADEMIC MANDATES (Aligned with Curriculum Courses)</h5>
-<ul>
- 	<li>Design Thinking</li>
- 	<li>Computational Thinking-Logic Building</li>
- 	<li>Hacker Earth: Python Intermediate</li>
- 	<li>SQL Developer</li>
-</ul>
-</div>
-<!-- Skill Expansion Section -->
-<div class="col-6 col-s-12">
-<h5 class="gradient-text">SKILL EXPANSION</h5>
-<ul>
- 	<li>Diverse Career Paths: Skill Sets</li>
- 	<li>Professional Networking; LinkedIn</li>
- 	<li>IDE Versatility</li>
-</ul>
-</div>
-</div>
-</div>
-                    </div>
-		        
-                    <div id="semester-2-tab" class="clearfix eael-tab-content-item " data-title-link="semester-2-tab">
-				        <div class="row"><!-- Academic Mandates Section -->
-  <div class="col-3 col-s-12">
-    <h5 class="gradient-text">ACADEMIC MANDATES (Aligned with Curriculum Courses)</h5>
-    <ul> 	
-      <li>HTML, CSS, Bootstrap</li> 	
-      <li>Learn JS</li> 	
-      <li>Hacker Earth: Data Structures</li> 	
-      <li>Excel and AnalyticsI</li>
-    </ul>
-  </div>
-  <!-- Skill Expansion Section -->
-  <div class="col-3 col-s-12">
-    <h5 class="gradient-text">SKILL EXPANSION</h5>
-    <ul> 	
-      <li>Technical Blogging</li> 	
-      <li>CCNA: Module 1</li> 	
-      <li>Business Intelligence &#8211; Visualization</li> 	
-      <li>Mastering Java</li>    
-      <li>IOT Specialization</li>
-      <li>YES Programme – Entrepreneurship Skill Development</li>
-    </ul>
-  </div>
-  <!-- Domain Excellence Section -->
-  <div class="col-3 col-s-12">
-    <h5 class="gradient-text">DOMAIN EXCELLENCE</h5>
-    <ul> 	
-      <li>IBM Data Science Professional/ IBM Full Stack SD / IBM Data Science Professional </li>
-    </ul>
-  </div>
-  <!-- Cross Campus Challenges Section -->
-  <div class="col-3 col-s-12">
-    <h5 class="gradient-text">CROSS CAMPUS CHALLENGES</h5>
-    <ul> 	
-      <li>Competitive Hackathon in Hacker Earth or any reputed Competitive Platforms / Coding Competitions / Open Source Contributions</li> 	
-      <li>Poster / Project / Idea / Conference</li>
-    </ul>
-  </div>
-</div>
-                    </div>
-		        
-                    <div id="semester-3-tab" class="clearfix eael-tab-content-item inactive" data-title-link="semester-3-tab">
-				        <div class="row"><!-- Academic Mandates Section -->
-  <div class="col-3 col-s-12">
-    <h5 class="gradient-text">ACADEMIC MANDATES (Aligned with Curriculum Courses)</h5>
-    <ul> 	
-      <li>Hacker Rank : Algorithms </li> 	
-      <li>Advanced JS (React, Vue)</li> 	
-      <li>Git &#038; Version Controlling System </li> 	
-      <li>Data Manipulation</li>
-      <li>Mastering Java Python Full Stack</li>
-    </ul>
-  </div>
-  <!-- Skill Expansion Section -->
-  <div class="col-3 col-s-12">
-    <h5 class="gradient-text">SKILL EXPANSION</h5>
-    <ul> 	
-      <li>Computer Networking</li> 	
-      <li>Mobile Development: Flutter</li>
-      <li>YES Programme – Entrepreneurship Skill Development</li>
-    </ul>
-  </div>
-  <!-- Domain Excellence Section -->
-  <div class="col-3 col-s-12">
-    <h5 class="gradient-text">DOMAIN EXCELLENCE</h5>
-    <ul> 	
-      <li>IBM Data Science Professional/ IBM Full Stack SD / IBM Data Science Professional </li>
-    </ul>
-  </div>
-  <!-- Cross Campus Challenges Section -->
-  <div class="col-3 col-s-12">
-    <h5 class="gradient-text">CROSS CAMPUS CHALLENGES</h5>
-    <ul> 	
-      <li>Competitive Hackathon in Hacker Earth or any reputed Competitive Platforms / Coding Competitions / Open Source Contributions</li> 	
-    </ul>
-  </div>
-</div>
-                    </div>
-		        
-                    <div id="semester-4-tab" class="clearfix eael-tab-content-item inactive" data-title-link="semester-4-tab">
-				        <div class="row">
-
-<!-- Academic Mandates Section -->
-<div class="col-3 col-s-12">
-<h5 class="gradient-text">ACADEMIC MANDATES (Aligned with Curriculum Courses)</h5>
-<ul>
- 	<li>Prompt Engineering</li>
- 	<li>Algorithms Specialization</li>
- 	<li>Tensorflow</li>
- 	<li>Mastering Java Python Full Stack</li>
-</ul>
-</div>
-<!-- Skill Expansion Section -->
-<div class="col-3 col-s-12">
-<h5 class="gradient-text">SKILL EXPANSION</h5>
-<ul>
- 	<li>CCNA : Module 2</li>
- 	<li>Agile Methodology</li>
- 	<li>YES Programme – Entrepreneurship Skill Development</li>
-</ul>
-</div>
-<!-- Domain Excellence Section -->
-<div class="col-3 col-s-12">
-<h5 class="gradient-text">DOMAIN EXCELLENCE</h5>
-<ul>
- 	<li>Google’s Data Analytics/ IBM AI Dev</li>
-</ul>
-</div>
-<!-- Cross Campus Challenges Section -->
-<div class="col-3 col-s-12">
-<h5 class="gradient-text">CROSS CAMPUS CHALLENGES</h5>
-<ul>
- 	<li>Competitive Hackathon in Hacker Earth or any reputed Competitive Platforms / Coding Competitions / Open Source Contributions</li>
- 	<li>Poster / Project / Idea /Conference</li>
-</ul>
-</div>
-</div>                    </div>
-		        
-                    <div id="semester-5-6-tab" class="clearfix eael-tab-content-item inactive" data-title-link="semester-5-6-tab">
-				        <div>
-<div class="row">
-<div class="col-12 col-s-12">
-<h5 class="gradient-text">CAREER READIENESS PROGRAMME &#038; INTERNSHIP</h5>
-</div>
-</div>
-</div>
-                    </div>
-		                    </div>
         </div>
-				</div>
-				</div>
-				<div class="elementor-element elementor-element-c21b80f elementor-widget elementor-widget-spacer" data-id="c21b80f" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-					</div>
-		</div>
-					</div>
-		</section>
+
+        @foreach ($semesters as $key => $notes)
+            <div class="rgu-sem-panel {{ $key === 'sem1' ? 'is-active' : '' }}" data-sem-panel="{{ $key }}">
+                @foreach ($notes as $note)
+                    <div class="rgu-sticky-note {{ $note['tone'] }}">
+                        <span class="rgu-pin"></span>
+                        <div class="rgu-sticky-note__icon"><i class="fas {{ $note['icon'] }}"></i></div>
+                        <div class="rgu-sticky-note__cat">{{ $note['cat'] }}</div>
+                        <div class="rgu-sticky-note__title">{{ $note['title'] }}</div>
+                    </div>
+                @endforeach
+            </div>
+        @endforeach
+
+        <div style="text-align: center;" class="rgu-reveal">
+            <a href="{{ route('admission') }}" class="rgu-btn rgu-btn--accent">
+                Let's Build Your Career <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>

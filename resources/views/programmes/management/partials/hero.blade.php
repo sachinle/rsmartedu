@@ -1,70 +1,47 @@
-<section class="elementor-section elementor-top-section elementor-element elementor-element-3784e06 elementor-section-full_width elementor-section-height-min-height elementor-section-height-default elementor-section-items-middle" data-id="3784e06" data-element_type="section" data-settings="{&quot;background_background&quot;:&quot;video&quot;,&quot;background_video_link&quot;:&quot;{{ storage_asset('assets/videos/Rsmart-vd-.mp4') }}&quot;}">
-								<div class="elementor-background-video-container elementor-hidden-mobile">
-													<video class="elementor-background-video-hosted" autoplay muted playsinline loop></video>
-											</div>
-									<div class="elementor-background-overlay"></div>
-							<div class="elementor-container elementor-column-gap-no">
-					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-6711e0a" data-id="6711e0a" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<section class="elementor-section elementor-inner-section elementor-element elementor-element-a90597f elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="a90597f" data-element_type="section">
-						<div class="elementor-container elementor-column-gap-default">
-					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-c83d360" data-id="c83d360" data-element_type="column">
-			<div class="elementor-widget-wrap elementor-element-populated">
-						<div class="elementor-element elementor-element-05c6fac elementor-widget elementor-widget-heading" data-id="05c6fac" data-element_type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Experience the New Era of</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-aaec76c elementor-widget elementor-widget-ucaddon_gradient_text_effect" data-id="aaec76c" data-element_type="widget" data-widget_type="ucaddon_gradient_text_effect.default">
-				<div class="elementor-widget-container">
-					
-<!-- start Gradient Text Effect -->
-<style>/* widget: Gradient Text Effect */
+<section class="rgu-hero rgu-spotlight">
+    <div class="rgu-aurora rgu-aurora--1"></div>
+    <div class="rgu-aurora rgu-aurora--2"></div>
 
-#uc_gradient_text_effect_elementor_aaec76c .ue_gradient_text{
-  color: #F76E1B;
-}
+    <div class="rgu-hero__content">
+        <span class="rgu-eyebrow rgu-eyebrow--dark">
+            <span class="rgu-eyebrow-dot"></span>
+            MANAGEMENT (MBA) • ANNA &amp; BHARATHIAR UNIV.
+        </span>
+        <h1 class="rgu-hero__heading">
+            Experience the New Era of
+            <span class="rgu-kinetic-wrap">
+                <span id="rgu-kinetic-word" class="rgu-kinetic-word">EXPERIENTIAL LEARNING</span>
+            </span>
+        </h1>
+        <p class="rgu-hero__lead">
+            24-Month Full / Part-Time MBA inside Rathinam IT &amp; Technology Park — adopt real startups, run live drop-shipping ventures, and solve MNC challenges from Day One.
+        </p>
+        <div class="rgu-hero__actions">
+            <a href="#rgu-mgmt-focus" class="rgu-btn rgu-btn--accent">
+                Business Focus Areas <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="{{ route('admission') }}" class="rgu-btn rgu-btn--glass">
+                Admission 2026–27
+            </a>
+        </div>
 
-@supports ((background-clip: text) or (-webkit-background-clip: text)) and ((text-fill-color: transparent) or (-webkit-text-fill-color: transparent)) {
-  #uc_gradient_text_effect_elementor_aaec76c .ue_gradient_text{
-    background-image: linear-gradient(
-      90deg,
-      #F76E1B 0%,
-      #AE00FF 100%
-    );
-    background-size: cover;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    text-fill-color: transparent;
-    display:inline-block;
-    
-  }
-  #uc_gradient_text_effect_elementor_aaec76c .ue_gradient_text::selection {
-    -webkit-text-fill-color: #474747;
-  }
-}
+        <div class="rgu-hero-chips">
+            <div class="rgu-float-card">
+                <div class="rgu-float-card__val">24 Months</div>
+                <div class="rgu-float-card__label">Full / Part Time Executive MBA</div>
+            </div>
+            <div class="rgu-float-card">
+                <div class="rgu-float-card__val">Live Labs</div>
+                <div class="rgu-float-card__label">Startup &amp; MNC Immersion</div>
+            </div>
+        </div>
+    </div>
 
-</style>
-
-<div id="uc_gradient_text_effect_elementor_aaec76c" class="ue-text">
-  <span class="ue_beginning_text"> </span> 
-  <span class="ue_gradient_text"> EXPERIENTIAL LEARNING </span>
-  <span class="ue_ending_text">  </span>
-</div>
-<!-- end Gradient Text Effect -->				</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
-				<div class="elementor-element elementor-element-a889cc0 elementor-widget elementor-widget-spacer" data-id="a889cc0" data-element_type="widget" data-widget_type="spacer.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-spacer">
-			<div class="elementor-spacer-inner"></div>
-		</div>
-						</div>
-				</div>
-					</div>
-		</div>
-					</div>
-		</section>
+    <div class="rgu-hero-showcase">
+        <div class="rgu-hero-video-card">
+            <video class="rgu-hero-video-card__player" autoplay muted loop playsinline>
+                <source src="{{ storage_asset('assets/videos/Rsmart-vd-.mp4') }}" type="video/mp4">
+            </video>
+        </div>
+    </div>
+</section>
