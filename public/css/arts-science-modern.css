@@ -1,0 +1,595 @@
+/* ==========================================================================
+   RSmart Intellect — Arts & Science Modern Layout (RGU Theme)
+   ========================================================================== */
+
+/* ---------- Overview Ribbon ---------- */
+.rgu-overview-ribbon {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  background: #ffffff;
+  border: 1px solid var(--rgu-primary-soft);
+  border-radius: 22px;
+  padding: 20px 26px;
+  box-shadow: 0 14px 34px rgba(102, 0, 102, 0.08);
+}
+
+.rgu-ov-item {
+  padding-right: 16px;
+  border-right: 1px solid var(--rgu-line);
+}
+.rgu-ov-item:nth-child(4) { border-right: none; }
+.rgu-ov-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--rgu-primary);
+  margin-bottom: 4px;
+}
+.rgu-ov-val {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--rgu-ink);
+}
+
+/* ---------- 3-Card Showcase Gallery ---------- */
+.rgu-as-gallery {
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr 0.9fr;
+  gap: 20px;
+}
+.rgu-as-gal-item {
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--rgu-line);
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
+  cursor: pointer;
+  height: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.rgu-as-gal-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 44px rgba(102, 0, 102, 0.16);
+}
+.rgu-as-gal-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.rgu-as-gal-item:hover img { transform: scale(1.05); }
+
+/* ---------- Horus-Inspired "IMAGINE!" Fan Showcase (RGU Plum Glow & Beams) ---------- */
+.rgu-imagine-head {
+  text-align: center;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 5;
+}
+.rgu-imagine-kicker {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(30px, 3.8vw, 46px);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  margin: 0 0 2px;
+  line-height: 1.05;
+}
+.rgu-imagine-sub {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 700;
+  color: #f1e9f5;
+  margin: 0 0 2px;
+}
+.rgu-imagine-accent {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 800;
+  color: var(--rgu-accent-light);
+  margin: 0;
+}
+
+.rgu-imagine-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 310px 1fr;
+  gap: 12px;
+  align-items: center;
+  min-height: 440px;
+  margin-bottom: 24px;
+}
+
+/* Trapezoidal Projection Light Beams radiating from center (RGU Plum -> Transparent) */
+.rgu-beam {
+  position: absolute;
+  top: 6%;
+  bottom: 6%;
+  width: 46%;
+  pointer-events: none;
+  z-index: 1;
+}
+.rgu-beam--left {
+  left: 3%;
+  background: linear-gradient(270deg, rgba(232, 180, 230, 0.24) 0%, rgba(145, 42, 143, 0.14) 55%, transparent 100%);
+  clip-path: polygon(100% 18%, 0% 0%, 0% 100%, 100% 82%);
+  filter: blur(2px);
+}
+.rgu-beam--right {
+  right: 3%;
+  background: linear-gradient(90deg, rgba(232, 180, 230, 0.24) 0%, rgba(26, 147, 214, 0.14) 55%, transparent 100%);
+  clip-path: polygon(0% 18%, 100% 0%, 100% 100%, 0% 82%);
+  filter: blur(2px);
+}
+
+.rgu-imagine-wing {
+  position: relative;
+  height: 430px;
+  perspective: 1100px;
+  z-index: 2;
+}
+
+.rgu-holo-card {
+  position: absolute;
+  width: 47%;
+  height: 178px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.16) 0%, rgba(145, 42, 143, 0.18) 100%);
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.38), 0 0 26px rgba(232, 180, 230, 0.20);
+  backdrop-filter: blur(8px);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.rgu-holo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0.92;
+}
+.rgu-holo-card__label {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: rgba(26, 7, 32, 0.82);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(232, 180, 230, 0.25);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+/* Staggered Arc Positions — Left Wing (outer top/bottom + inner upper/lower) */
+.rgu-imagine-wing--left .rgu-holo-card:nth-child(1) {
+  left: 0; top: 0;
+  transform: rotateY(16deg);
+}
+.rgu-imagine-wing--left .rgu-holo-card:nth-child(2) {
+  left: 4%; bottom: 6px;
+  transform: rotateY(14deg);
+}
+.rgu-imagine-wing--left .rgu-holo-card:nth-child(3) {
+  right: 2%; top: 56px;
+  transform: rotateY(9deg);
+}
+.rgu-imagine-wing--left .rgu-holo-card:nth-child(4) {
+  right: 0; bottom: 26px;
+  transform: rotateY(8deg);
+}
+
+/* Staggered Arc Positions — Right Wing (mirror) */
+.rgu-imagine-wing--right .rgu-holo-card:nth-child(1) {
+  left: 2%; top: 56px;
+  transform: rotateY(-9deg);
+}
+.rgu-imagine-wing--right .rgu-holo-card:nth-child(2) {
+  left: 0; bottom: 26px;
+  transform: rotateY(-8deg);
+}
+.rgu-imagine-wing--right .rgu-holo-card:nth-child(3) {
+  right: 0; top: 0;
+  transform: rotateY(-16deg);
+}
+.rgu-imagine-wing--right .rgu-holo-card:nth-child(4) {
+  right: 4%; bottom: 6px;
+  transform: rotateY(-14deg);
+}
+
+.rgu-holo-card:hover {
+  transform: rotateY(0deg) scale(1.06) !important;
+  border-color: var(--rgu-accent-light);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5), 0 0 34px rgba(197, 218, 90, 0.32);
+  z-index: 6;
+}
+
+/* Seamless Centerpiece (Soft radial & bottom fade, no hard box) */
+.rgu-imagine-center {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+}
+.rgu-imagine-center__glow {
+  position: absolute;
+  inset: -15% -20%;
+  background: radial-gradient(circle, rgba(232, 180, 230, 0.35) 0%, rgba(145, 42, 143, 0.18) 45%, transparent 72%);
+  filter: blur(22px);
+  pointer-events: none;
+}
+.rgu-imagine-center__frame {
+  height: 360px;
+  position: relative;
+  -webkit-mask-image: radial-gradient(ellipse 85% 90% at 50% 45%, #000 58%, transparent 100%);
+  mask-image: radial-gradient(ellipse 85% 90% at 50% 45%, #000 58%, transparent 100%);
+}
+.rgu-imagine-center__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.rgu-imagine-center__pill {
+  margin-top: -12px;
+  position: relative;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: 9999px;
+  background: rgba(26, 7, 32, 0.85);
+  border: 1.5px solid rgba(232, 180, 230, 0.45);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+.rgu-imagine-center__pill i { color: var(--rgu-accent-light); }
+
+.rgu-spec-banner {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  padding: 18px 26px;
+  text-align: center;
+  color: #ebd7ea;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+/* ---------- 4-Step Programme Journey ---------- */
+.rgu-journey-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.rgu-journey-card {
+  background: #ffffff;
+  border: 1px solid var(--rgu-line);
+  border-radius: 22px;
+  padding: 26px 26px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.rgu-journey-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--rgu-primary);
+}
+.rgu-journey-num {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #912a8f, #660066);
+  color: #ffffff;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.rgu-journey-card h3 {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--rgu-ink);
+  margin: 0 0 8px;
+}
+.rgu-journey-card ul {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.rgu-journey-card li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--rgu-muted);
+  margin-bottom: 5px;
+}
+.rgu-journey-card li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--rgu-primary);
+  font-weight: 800;
+}
+
+/* ---------- Pinned Sticky-Note Skill Board (Learning Beyond Classroom) ---------- */
+.rgu-pinboard {
+  background-color: #14081d;
+  background-image:
+    linear-gradient(to right, rgba(232, 180, 230, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(232, 180, 230, 0.08) 1px, transparent 1px);
+  background-size: 64px 64px;
+  color: #ffffff;
+  border: 1px solid rgba(232, 180, 230, 0.22);
+  box-shadow: 0 24px 60px rgba(20, 8, 29, 0.28);
+}
+
+.rgu-pinboard .rgu-title {
+  color: #ffffff !important;
+}
+.rgu-pinboard .rgu-subtitle {
+  color: #cbbbd0;
+}
+
+.rgu-sem-panel { display: none; }
+.rgu-sem-panel.is-active {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 22px;
+  max-width: 960px;
+  margin: 0 auto 30px;
+  animation: rguFadeUp 0.35s ease;
+}
+
+.rgu-sticky-note {
+  position: relative;
+  padding: 28px 16px 20px;
+  border-radius: 6px;
+  text-align: center;
+  background: #ffffff;
+  color: var(--rgu-ink);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.38);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+}
+
+.rgu-sticky-note:nth-child(3n+1) { transform: rotate(-2.2deg); }
+.rgu-sticky-note:nth-child(3n+2) { transform: rotate(1.8deg); }
+.rgu-sticky-note:nth-child(3n)   { transform: rotate(-1.4deg); }
+
+.rgu-sticky-note--plum {
+  background: linear-gradient(155deg, #912a8f 0%, #660066 100%);
+  color: #ffffff;
+}
+.rgu-sticky-note--sky {
+  background: linear-gradient(155deg, #1a93d6 0%, #0f6fa6 100%);
+  color: #ffffff;
+}
+
+.rgu-sticky-note:hover {
+  transform: rotate(0deg) translateY(-6px) scale(1.04) !important;
+  box-shadow: 0 24px 44px rgba(0, 0, 0, 0.5);
+  z-index: 4;
+}
+
+/* 3D Pushpin at top-center */
+.rgu-pin {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #e8b4e6, #660066 75%);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.45);
+}
+.rgu-sticky-note--plum .rgu-pin,
+.rgu-sticky-note--sky .rgu-pin {
+  background: radial-gradient(circle at 35% 30%, #e4f28e, #92ae00 75%);
+}
+
+.rgu-sticky-note__icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: var(--rgu-primary);
+}
+.rgu-sticky-note--plum .rgu-sticky-note__icon,
+.rgu-sticky-note--sky .rgu-sticky-note__icon {
+  color: #ffffff;
+}
+
+.rgu-sticky-note__cat {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.72;
+  margin-bottom: 5px;
+}
+
+.rgu-sticky-note__title {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* ---------- S2P Campus Banner ---------- */
+.rgu-s2p-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 32px;
+  align-items: center;
+}
+.rgu-s2p-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.rgu-s2p-photos img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+@keyframes rguFadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1024px) {
+  .rgu-overview-ribbon { grid-template-columns: 1fr 1fr; }
+  .rgu-ov-item { border-right: none; }
+  .rgu-as-gallery, .rgu-imagine-stage, .rgu-journey-grid, .rgu-sem-panel.is-active, .rgu-s2p-grid { grid-template-columns: 1fr; }
+  .rgu-beam { display: none; }
+  .rgu-imagine-wing { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .rgu-holo-card { position: relative; width: 100%; left: auto !important; right: auto !important; top: auto !important; bottom: auto !important; transform: none !important; }
+}
+@media (max-width: 680px) {
+  .rgu-overview-ribbon { grid-template-columns: 1fr; }
+  .rgu-s2p-photos { grid-template-columns: 1fr; }
+  .rgu-hover-carousel { padding: 20px 16px; padding-top: 64px; }
+  .rgu-hover-title { font-size: 22px; left: 16px; top: 20px; }
+  .rgu-hover-card, .rgu-hover-card__img { width: 165px; height: 215px; }
+  .rgu-hover-track:hover .rgu-hover-card:hover { transform: scale(1.25); }
+}
+
+/* ---------- Hover-Expand Carousel (Arts & Science Gallery) ---------- */
+.rgu-hover-showcase {
+  position: relative;
+  overflow: hidden;
+  min-height: 540px;
+}
+.rgu-hover-bg {
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: #252746;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.rgu-hover-texture {
+  background: linear-gradient(to top, rgba(15, 1, 64, 0.9), rgba(255, 214, 117, 0.9));
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.rgu-hover-carousel {
+  width: 100%;
+  overflow-x: auto;
+  padding: 30px;
+  padding-top: 70px;
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+}
+.rgu-hover-title {
+  color: rgb(77, 55, 102);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  position: absolute;
+  top: 28px;
+  left: 30px;
+  margin: 0;
+}
+.rgu-hover-track {
+  white-space: nowrap;
+  margin: 56px 0 36px;
+  padding: 0 90px 24px 0;
+  display: inline-block;
+}
+.rgu-hover-card {
+  width: 200px;
+  height: 250px;
+  border-radius: 20px;
+  background-color: #95bcd6;
+  overflow: hidden;
+  margin-right: 12px;
+  margin-top: 56px;
+  display: inline-block;
+  cursor: pointer;
+  transition: 1000ms all;
+  transform-origin: center left;
+  position: relative;
+  vertical-align: top;
+}
+.rgu-hover-card:hover ~ .rgu-hover-card {
+  transform: translate3d(100px, 0, 0);
+}
+.rgu-hover-track:hover .rgu-hover-card {
+  opacity: 0.3;
+}
+.rgu-hover-track:hover .rgu-hover-card:hover {
+  transform: scale(1.5);
+  opacity: 1;
+  z-index: 5;
+}
+.rgu-hover-card__img {
+  width: 200px;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+.rgu-hover-card__details {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0) 100%);
+  font-size: 10px;
+  opacity: 0;
+  transition: 450ms opacity;
+  padding: 12px;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  white-space: normal;
+}
+.rgu-hover-card:hover .rgu-hover-card__details,
+.rgu-hover-card__details:hover {
+  opacity: 1;
+}
+.rgu-hover-card__details .controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.rgu-hover-card__details span {
+  font-size: 1rem;
+  color: #2ecc71;
+}
+.rgu-hover-card__title {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 2px;
+  line-height: 1.25;
+}
+.rgu-hover-card__sub {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 10.5px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.25;
+}

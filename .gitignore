@@ -28,3 +28,5 @@ Thumbs.db
 
 # Local AI-assistant settings
 /.claude/settings.local.json
+
+.vercel
